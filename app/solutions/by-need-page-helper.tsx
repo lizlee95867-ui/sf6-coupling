@@ -1,6 +1,7 @@
-import Script from "next/script";
 import type { Metadata } from "next";
 import { siteConfig } from "@/site.config";
+import { JsonLd } from "@/components/seo/json-ld";
+import { SITE_ORG_ID, buildBreadcrumbList } from "@/lib/structured-data";
 import { getByNeedSolution, type ByNeedSlug } from "./by-need-data";
 import { ByNeedSolutionView } from "./by-need-solution-view";
 
@@ -46,61 +47,46 @@ export function ByNeedSolutionPage({ slug }: { slug: ByNeedSlug }) {
 
   return (
     <>
-      <Script id={`solution-schema-${solution.slug}`} type="application/ld+json">
-        {JSON.stringify({
+      <JsonLd
+        id={`solution-schema-${solution.slug}`}
+        data={{
           "@context": "https://schema.org",
           "@graph": [
             {
               "@type": "Service",
+              "@id": `${pageUrl}#service`,
               name: solution.heroTitle,
               description: solution.heroDescription,
               url: pageUrl,
               image: `${siteConfig.site_domain}${primaryImage}`,
-              provider: {
-                "@type": "Organization",
-                name: siteConfig.brand.legalName,
-                url: siteConfig.site_domain,
-              },
+              provider: { "@id": SITE_ORG_ID },
               areaServed: "Worldwide",
               serviceType: solution.applySection.items.map((item) => item.title),
             },
-            {
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                {
-                  "@type": "ListItem",
-                  position: 1,
-                  name: "Home",
-                  item: siteConfig.site_domain,
-                },
-                {
-                  "@type": "ListItem",
-                  position: 2,
-                  name: "Solutions",
-                  item: `${siteConfig.site_domain}/solutions`,
-                },
-                {
-                  "@type": "ListItem",
-                  position: 3,
-                  name: solution.heroTitle,
-                  item: pageUrl,
-                },
-              ],
-            },
-            {
-              "@type": "FAQPage",
-              mainEntity: solution.faqs.map((faq) => ({
-                "@type": "Question",
-                name: faq.question,
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: faq.answer,
-                },
-              })),
-            },
+            buildBreadcrumbList([
+              { name: "Home", path: "/" },
+              { name: "Solutions", path: "/solutions" },
+              { name: solution.heroTitle, path: `/solutions/${solution.slug}` },
+            ]),
+            ...(solution.faqs.length > 0
+              ? [
+                  {
+                    "@type": "FAQPage",
+                    "@id": `${pageUrl}#faq`,
+                    mainEntity: solution.faqs.map((faq) => ({
+                      "@type": "Question",
+                      name: faq.question,
+                      acceptedAnswer: {
+                        "@type": "Answer",
+                        text: faq.answer,
+                      },
+                    })),
+                  },
+                ]
+              : []),
           ],
-        })}
-      </Script>
+        }}
+      />
       <ByNeedSolutionView solution={solution} />
     </>
   );

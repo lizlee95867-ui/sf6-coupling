@@ -1,12 +1,20 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import type { Metadata } from "next";
 import { ArrowRight, ArrowUpRight, ChevronRight } from "lucide-react";
 import { siteConfig } from "@/site.config";
+import { JsonLd } from "@/components/seo/json-ld";
+import {
+  SITE_ORG_ID,
+  SITE_WEBSITE_ID,
+  absoluteUrl,
+} from "@/lib/structured-data";
 import { HomeBanner } from "@/components/home/home-banner";
 import { FieldExperienceGallery } from "@/components/home/field-experience-gallery";
 import { byNeedSolutions } from "@/app/solutions/by-need-data";
+import { specializedBanner } from "@/app/solutions/specialized-applications/data";
+import { getPostsPaginated } from "@/lib/wordpress";
+import { decodeHtmlEntities, stripHtmlToText } from "@/lib/post-helpers";
 
 export const revalidate = 0;
 
@@ -59,16 +67,100 @@ const services = [
   { title: "Intelligent Sensor", description: "Connected sensing for dependable gas density, pressure and environmental monitoring.", image: "/pics/home/intelligent-sf6-sensor.webp", href: "/support-service#monitoring-integration", className: "lg:col-span-4 lg:row-span-1" },
 ];
 
-export default function Home() {
+const TWO_DAYS_MS = 2 * 24 * 60 * 60 * 1000;
+
+const rotatingSolutions = [
+  ...byNeedSolutions.map((solution) => ({
+    title: solution.heroTitle,
+    href: `/solutions/${solution.slug}`,
+    bannerImage: solution.bannerImage,
+    bannerAlt: solution.bannerAlt || solution.heroTitle,
+    width: 1920,
+    height: 663,
+  })),
+  {
+    title: specializedBanner.title,
+    href: "/solutions/specialized-applications",
+    bannerImage: specializedBanner.image,
+    bannerAlt: specializedBanner.imageAlt,
+    width: specializedBanner.imageWidth,
+    height: specializedBanner.imageHeight,
+  },
+];
+
+export default async function Home() {
+  const rotationIndex =
+    Math.floor(Date.now() / TWO_DAYS_MS) % rotatingSolutions.length;
+  const activeSolution = rotatingSolutions[rotationIndex];
+
+  let latestPostHref = "/posts";
+  let latestPostTitle = "Building Safer Substations with Connected Sensing";
+  let latestPostImage: string | null = null;
+  let latestPostAlt = "Intelligent SF6 sensor technology";
+
+  try {
+    const { data: latestPosts } = await getPostsPaginated(1, 1);
+    const latestPost = latestPosts[0];
+    if (latestPost) {
+      latestPostHref = `/posts/${latestPost.slug}`;
+      latestPostTitle = decodeHtmlEntities(
+        stripHtmlToText(latestPost.title.rendered)
+      );
+      const featuredMedia = latestPost._embedded?.["wp:featuredmedia"]?.[0];
+      if (featuredMedia?.source_url) {
+        latestPostImage = featuredMedia.source_url;
+        latestPostAlt = featuredMedia.alt_text || latestPostTitle;
+      }
+    }
+  } catch {
+    // Fallback to static Know-How cover if WordPress is temporarily unreachable
+  }
+
   return (
     <div className="bg-white text-slate-800">
-      <Script id="organization-schema" type="application/ld+json">{JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: siteConfig.brand.legalName, url: siteConfig.site_domain, email: siteConfig.contact.email, telephone: siteConfig.contact.phone })}</Script>
+      <JsonLd
+        id="home-page-schema"
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": `${siteConfig.site_domain}/#webpage`,
+              url: siteConfig.site_domain,
+              name: "SF6 Solutions | Engineering Applications & SF6 Gas Management",
+              description:
+                "Professional SF6 gas analysis, leak detection, recovery, purification and lifecycle service solutions for power transmission and switchgear.",
+              isPartOf: { "@id": SITE_WEBSITE_ID },
+              about: { "@id": SITE_ORG_ID },
+              inLanguage: "en",
+            },
+            {
+              "@type": "ItemList",
+              name: "Main SF6 Products",
+              itemListElement: products.map((item, idx) => ({
+                "@type": "ListItem",
+                position: idx + 1,
+                name: `${item.code} ${item.title}`,
+                url: absoluteUrl(item.href),
+                image: absoluteUrl(item.image),
+              })),
+            },
+          ],
+        }}
+      />
 
       <HomeBanner />
 
       <section className="mx-auto grid max-w-[1600px] gap-5 px-5 py-12 sm:px-6 sm:py-14 lg:grid-cols-12">
-        <Link href="/solutions" className="group relative min-h-64 overflow-hidden rounded-2xl bg-[#0b1b3d] p-7 text-white lg:col-span-4"><Image src="/pics/home/online-sf6-monitoring-instrumentation.webp" alt="SF6 online monitoring solutions" width={1200} height={800} sizes="(min-width:1024px) 34vw, 100vw" className="absolute inset-0 h-full w-full object-cover opacity-55 transition duration-500 group-hover:scale-105" /><div className="absolute inset-0 bg-gradient-to-t from-[#071a3d] via-[#071a3d]/55 to-transparent" /><div className="relative flex h-full flex-col justify-end"><p className="text-xs font-bold uppercase tracking-[.16em] text-cyan-300">Solutions</p><h2 className="mt-2 max-w-sm text-xl font-black leading-snug">Digital Monitoring for Reliable Power Transmission</h2><span className="mt-5 flex items-center gap-2 text-sm font-bold">Explore Solutions <ArrowRight size={16}/></span></div></Link>
-        <Link href="/posts" className="group relative min-h-64 overflow-hidden rounded-2xl bg-slate-100 p-7 lg:col-span-4"><Image src="/pics/home/intelligent-sf6-sensor.webp" alt="Intelligent SF6 sensor technology" width={1200} height={800} sizes="(min-width:1024px) 34vw, 100vw" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" /><div className="absolute inset-0 bg-gradient-to-t from-white via-white/60 to-transparent" /><div className="relative flex h-full flex-col justify-end"><p className="text-xs font-bold uppercase tracking-[.16em] text-[#003a79]">Know-How</p><h2 className="mt-2 max-w-sm text-xl font-black leading-snug text-[#0b1b3d]">Building Safer Substations with Connected Sensing</h2><span className="mt-5 flex items-center gap-2 text-sm font-bold text-[#003a79]">Read Insights <ArrowRight size={16}/></span></div></Link>
+        <Link href={activeSolution.href} className="group relative min-h-64 overflow-hidden rounded-2xl bg-[#0b1b3d] p-7 text-white lg:col-span-4"><Image src={activeSolution.bannerImage} alt={activeSolution.bannerAlt} data-image-name={activeSolution.title} width={activeSolution.width} height={activeSolution.height} sizes="(min-width:1024px) 34vw, 100vw" className="absolute inset-0 h-full w-full object-cover opacity-70 transition duration-500 group-hover:scale-105" /><div className="absolute inset-0 bg-gradient-to-t from-[#071a3d] via-[#071a3d]/55 to-transparent" /><div className="relative flex h-full flex-col justify-end"><p className="text-xs font-bold uppercase tracking-[.16em] text-cyan-300">Solutions</p><h2 className="mt-2 max-w-sm text-xl font-black leading-snug">{activeSolution.title}</h2><span className="mt-5 flex items-center gap-2 text-sm font-bold">Explore Solutions <ArrowRight size={16}/></span></div></Link>
+        <Link href={latestPostHref} className="group relative min-h-64 overflow-hidden rounded-2xl bg-slate-100 p-7 lg:col-span-4">
+          {latestPostImage ? (
+            /* eslint-disable-next-line @next/next/no-img-element */
+            <img src={latestPostImage} alt={latestPostAlt} data-image-name={latestPostTitle} width={1200} height={800} loading="eager" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+          ) : (
+            <Image src="/pics/home/intelligent-sf6-sensor.webp" alt={latestPostAlt} width={1200} height={800} sizes="(min-width:1024px) 34vw, 100vw" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+          )}
+          <div className="absolute inset-0 bg-gradient-to-t from-white/95 via-white/75 to-white/10" /><div className="relative flex h-full flex-col justify-end"><p className="text-xs font-bold uppercase tracking-[.16em] text-[#003a79]">Know-How</p><h2 className="mt-2 line-clamp-2 max-w-sm text-xl font-black leading-snug text-[#0b1b3d]">{latestPostTitle}</h2><span className="mt-5 flex items-center gap-2 text-sm font-bold text-[#003a79]">Explore More <ArrowRight size={16}/></span></div></Link>
         <div className="rounded-2xl bg-[#003a79] p-7 text-white lg:col-span-4"><p className="text-xs font-bold uppercase tracking-[.16em] text-cyan-300">Sales Contact</p><h2 className="mt-2 text-2xl font-black">Find the Right SF6 Solution</h2><p className="mt-3 text-sm leading-6 text-blue-100">Tell our engineers what you need and receive a solution matched to your equipment and application.</p><div className="mt-6 grid gap-3"><Link href="/products" className="flex items-center justify-between rounded-xl border border-white/20 bg-white/10 px-4 py-3 text-sm font-bold hover:bg-white/15">Browse All Products <ChevronRight size={17}/></Link><Link href="/contact" className="flex items-center justify-between rounded-xl bg-white px-4 py-3 text-sm font-bold text-[#003a79] hover:bg-cyan-50">Contact Our Team <ArrowRight size={17}/></Link></div></div>
       </section>
 
@@ -87,7 +179,7 @@ export default function Home() {
               View All Solutions <ArrowRight size={17} />
             </Link>
           </div>
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {byNeedSolutions.map((solution) => (
               <Link
                 key={solution.slug}
@@ -101,7 +193,7 @@ export default function Home() {
                     data-image-name={solution.integratedSolution.heading}
                     width={solution.integratedSolution.imageWidth || solution.challenges.imageWidth}
                     height={solution.integratedSolution.imageHeight || solution.challenges.imageHeight}
-                    sizes="(min-width:1024px) 24vw, (min-width:640px) 48vw, 100vw"
+                    sizes="(min-width:1024px) 32vw, (min-width:640px) 48vw, 100vw"
                     className="h-full w-full object-contain p-1.5 transition duration-500 group-hover:scale-105"
                   />
                   <span className="absolute left-3 top-3 rounded-full bg-[#071b3d]/85 px-3 py-1 text-[11px] font-bold text-cyan-300 backdrop-blur-sm">
@@ -121,6 +213,36 @@ export default function Home() {
                 </div>
               </Link>
             ))}
+            <Link
+              href="/solutions/specialized-applications"
+              className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition hover:-translate-y-1 hover:border-[#003a79]/40 hover:shadow-lg"
+            >
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#061c3f]">
+                <Image
+                  src={specializedBanner.image}
+                  alt={specializedBanner.imageAlt}
+                  data-image-name={specializedBanner.title}
+                  width={specializedBanner.imageWidth}
+                  height={specializedBanner.imageHeight}
+                  sizes="(min-width:1024px) 32vw, (min-width:640px) 48vw, 100vw"
+                  className="h-full w-full object-cover object-right transition duration-500 group-hover:scale-105"
+                />
+                <span className="absolute left-3 top-3 rounded-full bg-[#071b3d]/85 px-3 py-1 text-[11px] font-bold text-cyan-300 backdrop-blur-sm">
+                  {specializedBanner.navTitle}
+                </span>
+              </div>
+              <div className="flex flex-1 flex-col p-5">
+                <h3 className="text-lg font-bold leading-snug text-[#0b1b3d] group-hover:text-[#003a79]">
+                  {specializedBanner.title}
+                </h3>
+                <p className="mt-2 line-clamp-3 text-sm leading-6 text-slate-600">
+                  {specializedBanner.description}
+                </p>
+                <span className="mt-auto inline-flex items-center gap-1.5 pt-4 text-xs font-bold text-[#003a79] group-hover:text-[#00a6df]">
+                  Explore Solution <ArrowRight size={14} className="transition group-hover:translate-x-0.5" />
+                </span>
+              </div>
+            </Link>
           </div>
         </div>
       </section>

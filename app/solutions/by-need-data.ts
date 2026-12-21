@@ -2,7 +2,8 @@ export type ByNeedSlug =
   | "underground-gis"
   | "offshore-substations"
   | "cold-climate-substations"
-  | "sf6-cylinder-storage";
+  | "sf6-cylinder-storage"
+  | "hydropower-substations";
 
 export type ChallengeBullet = {
   title: string;
@@ -753,28 +754,28 @@ export const byNeedSolutions: ByNeedSolution[] = [
         "The following photographs show field operations from actual projects.",
       photos: [
         {
-          src: "/pics/solutions/sf6-cylinder-storage/sf6-cylinder-storage-solution-apply-1.webp",
+          src: "/pics/solutions/sf6-cylinder-storage/sf6-cylinder-storage-apply-v2-1.webp",
           alt: "Intelligent SF6 cylinder storage system installed in an operating gas management base 1",
-          width: 1200,
-          height: 900,
+          width: 1400,
+          height: 1050,
         },
         {
-          src: "/pics/solutions/sf6-cylinder-storage/sf6-cylinder-storage-solution-apply-2.webp",
+          src: "/pics/solutions/sf6-cylinder-storage/sf6-cylinder-storage-apply-v2-2.webp",
           alt: "Organized SF6 gas cylinder storage racks and automated handling facility 2",
-          width: 1200,
-          height: 900,
+          width: 1400,
+          height: 1050,
         },
         {
-          src: "/pics/solutions/sf6-cylinder-storage/sf6-cylinder-storage-solution-apply-3.webp",
+          src: "/pics/solutions/sf6-cylinder-storage/sf6-cylinder-storage-apply-v2-3.webp",
           alt: "Automated magnetic retrieval mechanism inside SF6 cylinder storage facility 3",
-          width: 1200,
-          height: 900,
+          width: 1400,
+          height: 1050,
         },
         {
-          src: "/pics/solutions/sf6-cylinder-storage/sf6-cylinder-storage-solution-apply-4.webp",
+          src: "/pics/solutions/sf6-cylinder-storage/sf6-cylinder-storage-apply-v2-4.webp",
           alt: "Centralized SF6 cylinder storage management installation 4",
-          width: 1200,
-          height: 900,
+          width: 1400,
+          height: 1050,
         },
       ],
     },
@@ -817,6 +818,226 @@ export const byNeedSolutions: ByNeedSolution[] = [
         "magnetic cylinder retrieval",
         "SF6 warehouse management",
         "SF6 gas cylinder inventory",
+      ],
+    },
+  },
+  {
+    slug: "hydropower-substations",
+    navTitle: "Hydropower Substations",
+    shortTitle: "Hydropower Substations Solution",
+    badge: "Applications · Hydropower Substations",
+    heroTitle: "SF6 Solutions for Hydropower Substations",
+    heroDescription:
+      "A practical SF6 solution for hydropower substations and underground or humid switchyards, covering monitoring, leak detection and gas handling in demanding site conditions.",
+    bannerImage:
+      "/pics/solutions/hydropower-substations/hydropower-substations-solution-banner.webp",
+    bannerAlt:
+      "Hydropower substation and mountain valley GIS switchyard SF6 gas management solution",
+    challenges: {
+      heading: "Challenges in Hydropower Substation Applications",
+      intro:
+        "Hydropower facilities often place switchgear and GIS equipment in mountainous locations, river valleys or underground caverns where layout space, access routes and ambient conditions are closely tied to power generation operations.",
+      bulletLead:
+        "However, operating GIS equipment and carrying out SF6-related work in hydropower environments introduces specific challenges for gas management:",
+      bullets: [
+        {
+          title: "Humidity & Condensation",
+          description:
+            "Proximity to water, underground caverns and seasonal temperature shifts can lead to high humidity and condensation, increasing moisture ingress and corrosion risks.",
+        },
+        {
+          title: "Confined Spaces & Low-Lying Accumulation",
+          description:
+            "Sub-surface powerhouses, rock caverns and lower galleries often have limited natural ventilation. Because SF6 is heavier than air, leaked gas can accumulate in low areas and create an asphyxiation risk.",
+        },
+        {
+          title: "Access & Terrain Constraints",
+          description:
+            "Steep terrain, narrow tunnels, multi-level layouts and tight equipment clearances can complicate moving recovery units, cylinders and hoses to the work area.",
+        },
+        {
+          title: "Maintenance Scheduling & Lifecycle Cost",
+          description:
+            "Outage windows are often coordinated with generation schedules and water conditions, while ventilation, dehumidification and emissions compliance add to ongoing operating costs.",
+        },
+        {
+          title: "Environmental & Emissions Compliance",
+          description:
+            "Growing scrutiny on high-GWP emissions and lifecycle reporting requires disciplined leak control, accurate gas accounting and proper handling of recovered or degraded gas.",
+        },
+      ],
+      outro:
+        "Maintenance work presents further challenges. Recovery units, gas cylinders and connecting hoses must be transported into the station or cavern and positioned near the GIS compartments. Restricted access routes, limited floor space and equipment clearances can make gas recovery and refilling operations more difficult.",
+      image:
+        "/pics/solutions/hydropower-substations/hydropower-substations-solution-challenges.webp",
+      imageWidth: 1600,
+      imageHeight: 900,
+      imageAlt:
+        "Infographic showing hydropower substation SF6 challenges including humidity, confined caverns, steep terrain access, scheduling and emissions compliance",
+    },
+    integratedSolution: {
+      heading: "Integrated Solution for Hydropower Substation",
+      description:
+        "Hydropower facilities benefit from a coordinated SF6 management approach rather than isolated tools. We provide a solution that integrates room monitoring, leak inspection, gas recovery, analysis and storage to match station conditions and maintenance workflows.",
+      image:
+        "/pics/solutions/hydropower-substations/integrated-hydropower-substation-solution.webp",
+      imageWidth: 1600,
+      imageHeight: 533,
+      imageAlt:
+        "Integrated 5-station SF6 gas management architecture for hydropower substations covering room monitoring, leak inspection, gas analysis, handling and storage",
+    },
+    applySection: {
+      heading: "Apply the Solution",
+      items: [
+        {
+          number: "01",
+          shortLabel: "Room Monitor",
+          title: "Room Monitor Control",
+          description:
+            "A fixed SF6 monitoring system measures gas concentration at selected locations across the hydropower switchgear room, gallery or cavern. The control unit receives sensor signals and provides monitoring information and alarms for personnel on site.",
+          applicableEquipment:
+            "Fixed SF6 gas leakage online monitoring system (control unit, sensors and alarm unit).",
+          relatedModels: ["LL34"],
+        },
+        {
+          number: "02",
+          shortLabel: "Leak Inspection",
+          title: "Leak Inspection",
+          description:
+            "Leakage checks are carried out around GIS valves, joints, flanges and gas connections. Portable detectors help technicians locate suspected leakage points, while online detection equipment can be used where continuous monitoring is required.",
+          applicableEquipment:
+            "LL32 SF6 infrared leak detector and online monitoring/detection system.",
+          relatedModels: ["LL32"],
+        },
+        {
+          number: "03",
+          shortLabel: "Gas Analysis",
+          title: "SF6 Gas Analysis",
+          description:
+            "Gas analysis helps assess recovered or in-service SF6 before reuse or further treatment. The required measurements depend on the applicable gas-quality criteria and intended use.",
+          applicableEquipment:
+            "LA913 SF6 gas analyzer with pump-back system and diagnostic instruments.",
+          relatedModels: ["LA913"],
+        },
+        {
+          number: "04",
+          shortLabel: "Gas Handling",
+          title: "SF6 Gas Handling",
+          description:
+            "During hydropower substation commissioning, servicing or maintenance, suitable SF6 handling equipment transfers SF6 gas from the gas compartment into storage cylinders or tanks. Equipment selection depends on gas quantity, pressure, site access and available space.",
+          applicableEquipment:
+            "LR051 compact SF6 service unit and recovery/handling cart.",
+          relatedModels: ["LR051"],
+        },
+        {
+          number: "05",
+          shortLabel: "Gas Storage",
+          title: "SF6 Gas Storage",
+          description:
+            "Following recovery, SF6 is transferred to suitable cylinders or storage tanks. Weighing equipment helps record the quantity of recovered gas and manage subsequent storage, treatment or reuse.",
+          applicableEquipment:
+            "SF6 storage cylinders, cylinder racks, buffer tanks and weighing accessories.",
+          relatedModels: ["LF-JFC", "LK JFP"],
+        },
+      ],
+    },
+    onSiteSection: {
+      heading: "On-site Application",
+      description:
+        "The following photographs show field operations from actual hydropower substation projects.",
+      photos: [
+        {
+          src: "/pics/solutions/hydropower-substations/hydropower-substations-solution-apply-1.webp",
+          alt: "Hydropower substation SF6 gas handling field operation 1",
+          width: 1200,
+          height: 900,
+        },
+        {
+          src: "/pics/solutions/hydropower-substations/hydropower-substations-solution-apply-2.webp",
+          alt: "Hydropower substation SF6 gas handling field operation 2",
+          width: 1200,
+          height: 900,
+        },
+        {
+          src: "/pics/solutions/hydropower-substations/hydropower-substations-solution-apply-3.webp",
+          alt: "Hydropower substation SF6 gas handling field operation 3",
+          width: 1200,
+          height: 900,
+        },
+        {
+          src: "/pics/solutions/hydropower-substations/hydropower-substations-solution-apply-4.webp",
+          alt: "Hydropower substation SF6 gas handling field operation 4",
+          width: 1200,
+          height: 900,
+        },
+        {
+          src: "/pics/solutions/hydropower-substations/hydropower-substations-solution-apply-5.webp",
+          alt: "Hydropower substation SF6 gas handling field operation 5",
+          width: 1200,
+          height: 900,
+        },
+        {
+          src: "/pics/solutions/hydropower-substations/hydropower-substations-solution-apply-6.webp",
+          alt: "Hydropower substation SF6 gas handling field operation 6",
+          width: 1200,
+          height: 900,
+        },
+        {
+          src: "/pics/solutions/hydropower-substations/hydropower-substations-solution-apply-7.webp",
+          alt: "Hydropower substation SF6 gas handling field operation 7",
+          width: 1200,
+          height: 900,
+        },
+        {
+          src: "/pics/solutions/hydropower-substations/hydropower-substations-solution-apply-8.webp",
+          alt: "Hydropower substation SF6 gas handling field operation 8",
+          width: 1200,
+          height: 900,
+        },
+      ],
+    },
+    faqs: [
+      {
+        question:
+          "Q1. Why is moisture and humidity control especially important in hydropower SF6 equipment?",
+        answer:
+          "High ambient humidity and temperature fluctuations—common near rivers, reservoirs and underground caverns—can increase condensation and moisture risks if seals or gas handling practices are not properly controlled. Routine analysis with instruments such as the LA913 SF6 gas analyzer helps check gas quality and moisture levels before equipment is returned to service.",
+      },
+      {
+        question:
+          "Q2. What makes gas handling more challenging in underground or mountainous hydropower stations?",
+        answer:
+          "Tight tunnels, multi-level walkways, limited crane or vehicle access, and compact switchgear rooms can restrict how easily heavy equipment and gas cylinders are moved into position. Compact units like the LR051 SF6 service unit, along with careful hose and cylinder routing, help simplify work in space-constrained stations.",
+      },
+      {
+        question:
+          "Q3. Does fixed SF6 room monitoring also detect oxygen deficiency?",
+        answer:
+          "Not necessarily. An SF6 monitoring system measures SF6 concentration in the monitored area. It does not measure oxygen concentration unless oxygen sensors are also included. Where oxygen deficiency monitoring is required, a separate oxygen detection system should be specified.",
+      },
+      {
+        question:
+          "Q4. Can SF6 management equipment be added to an existing hydropower substation?",
+        answer:
+          "Yes. Existing facilities can be assessed for additional monitoring and gas-handling equipment. The assessment considers the GIS room or cavern layout, available installation space, access routes, humidity and ventilation conditions, existing monitoring arrangements and gas-handling requirements. Equipment selection and installation positions are then determined according to the site conditions.",
+      },
+    ],
+    cta: {
+      heading: "Discuss Your Hydropower Substation Project",
+      description:
+        "Share your GIS layout, monitoring objectives and gas-handling requirements with our team. We can review the site conditions and discuss a suitable equipment configuration.",
+      email: "sales@sf6solution.com",
+    },
+    seo: {
+      title: "SF6 Solutions for Hydropower Substations | Monitoring, Leak Detection & Gas Handling",
+      description:
+        "A practical SF6 solution for hydropower substations and underground or humid switchyards covering room monitor control, leak inspection, gas analysis, gas handling and storage.",
+      keywords: [
+        "hydropower substation SF6 solution",
+        "hydropower plant GIS gas handling",
+        "humid switchyard SF6 monitoring",
+        "underground cavern SF6 recovery",
+        "SF6 leak detection hydropower",
       ],
     },
   },

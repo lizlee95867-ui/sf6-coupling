@@ -1,18 +1,27 @@
-import { getPostBySlug } from "@/lib/wordpress";
-import { generateContentMetadata, stripHtml } from "@/lib/metadata";
-
-import { Section, Container, Article, Prose } from "@/components/craft";
-import { badgeVariants } from "@/components/ui/badge";
-import { Breadcrumb, BreadcrumbList, BreadcrumbItem, BreadcrumbLink, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
-import { cn } from "@/lib/utils";
-
-import Link from "next/link";
-import Script from "next/script";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { siteConfig } from "@/site.config";
+
+import { getPostBySlug, getPostsPaginated } from "@/lib/wordpress";
+import { generateContentMetadata, stripHtml } from "@/lib/metadata";
+import {
+  decodeHtmlEntities,
+  extractQuickReading,
+  matchRelatedProducts,
+  parseArticleContent,
+  stripHtmlToText,
+} from "@/lib/post-helpers";
+import { JsonLd } from "@/components/seo/json-ld";
+import { buildArticleGraph } from "@/lib/structured-data";
+import productData from "@/data/product-singles.json";
+import type { ProductSingle } from "@/app/products/product-single-types";
+import {
+  PostArticleLayout,
+  type RelatedPostCard,
+} from "./post-article-layout";
 
 export const dynamic = "force-dynamic";
+
+const allProducts = productData as ProductSingle[];
 
 export async function generateMetadata({
   params,
@@ -27,8 +36,8 @@ export async function generateMetadata({
   }
 
   return generateContentMetadata({
-    title: post.title.rendered,
-    description: stripHtml(post.excerpt.rendered),
+    title: decodeHtmlEntities(stripHtml(post.title.rendered)),
+    description: decodeHtmlEntities(stripHtml(post.excerpt.rendered)),
     slug: post.slug,
     basePath: "posts",
   });
@@ -49,109 +58,105 @@ export default async function Page({
   const author = post._embedded?.author?.[0];
   const featuredMedia = post._embedded?.["wp:featuredmedia"]?.[0];
   const category = post._embedded?.["wp:term"]?.[0]?.[0];
-  const canonicalUrl = `${siteConfig.site_domain}/posts/${post.slug}`;
-  const date = new Date(post.date).toLocaleDateString("en-US", {
+  const tags = (post._embedded?.["wp:term"]?.[1] ?? []).map((t) => ({
+    id: t.id,
+    name: decodeHtmlEntities(t.name),
+  }));
+
+  const cleanTitle = decodeHtmlEntities(stripHtml(post.title.rendered));
+  const cleanDescription = decodeHtmlEntities(stripHtml(post.excerpt.rendered));
+  const plainArticleText = stripHtmlToText(post.content.rendered);
+  const wordCount = plainArticleText ? plainArticleText.split(/\s+/).length : undefined;
+  const dateFormatted = new Date(post.date).toLocaleDateString("en-US", {
     month: "long",
     day: "numeric",
     year: "numeric",
   });
 
+  // Parse headings & reading time for sticky left Article Outline and Quick Reading
+  const { processedHtml, headings, readingMinutes } = parseArticleContent(
+    post.content.rendered
+  );
+  const quickReading = extractQuickReading(post, headings, readingMinutes);
+
+  // Match top 3 relevant SF6 products for this specific article
+  const relatedProducts = matchRelatedProducts(post, allProducts, 3);
+
+  // Fetch related WordPress articles (same category first, then recent fallback)
+  const [sameCatRes, recentRes] = await Promise.all([
+    category
+      ? getPostsPaginated(1, 5, { category: String(category.id) })
+      : Promise.resolve({ data: [], headers: { total: 0, totalPages: 0 } }),
+    getPostsPaginated(1, 6),
+  ]);
+
+  const seenPostIds = new Set<number>([post.id]);
+  const relatedPosts: RelatedPostCard[] = [];
+  for (const candidate of [...sameCatRes.data, ...recentRes.data]) {
+    if (seenPostIds.has(candidate.id)) continue;
+    seenPostIds.add(candidate.id);
+    const media = candidate._embedded?.["wp:featuredmedia"]?.[0];
+    const cat = candidate._embedded?.["wp:term"]?.[0]?.[0];
+    relatedPosts.push({
+      id: candidate.id,
+      slug: candidate.slug,
+      title: decodeHtmlEntities(stripHtml(candidate.title.rendered)),
+      date: new Date(candidate.date).toLocaleDateString("en-US", {
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+      }),
+      image: media?.source_url,
+      category: cat?.name,
+    });
+    if (relatedPosts.length >= 3) break;
+  }
+
   return (
-    <Section>
-      <Container>
-        <Script id={`post-schema-${post.id}`} type="application/ld+json">
-          {JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BlogPosting",
-            "headline": stripHtml(post.title.rendered),
-            "description": stripHtml(post.excerpt.rendered),
-            "datePublished": post.date,
-            "dateModified": post.modified,
-            "mainEntityOfPage": canonicalUrl,
-            "url": canonicalUrl,
-            "author": author?.name
-              ? {
-                  "@type": "Person",
-                  "name": author.name,
-                }
-              : undefined,
-            "publisher": {
-              "@type": "Organization",
-              "name": siteConfig.brand.legalName,
-              "logo": {
-                "@type": "ImageObject",
-                "url": siteConfig.brand.logoUrl,
-              },
-            },
-            "image": featuredMedia?.source_url
-              ? [featuredMedia.source_url]
-              : [`${siteConfig.site_domain}/opengraph-image.jpeg`],
-            "articleSection": category?.name,
-          })}
-        </Script>
-        <Breadcrumb className="mb-4">
-          <BreadcrumbList>
-            <BreadcrumbItem>
-              <BreadcrumbLink href="/">Home</BreadcrumbLink>
-            </BreadcrumbItem>
-            <BreadcrumbSeparator />
-            <BreadcrumbItem>
-              <BreadcrumbLink href="/posts">SF6 Gas News & Insights</BreadcrumbLink>
-            </BreadcrumbItem>
-            <BreadcrumbSeparator />
-            <BreadcrumbItem>
-              <BreadcrumbPage>{post.title.rendered}</BreadcrumbPage>
-            </BreadcrumbItem>
-          </BreadcrumbList>
-        </Breadcrumb>
-        <Prose>
-          <h1>
-            <span
-                dangerouslySetInnerHTML={{ __html: post.title.rendered }}
-              ></span>
-          </h1>
-          <div className="flex justify-between items-center gap-4 text-sm mb-4">
-            <h5>
-              Published {date}
-              {author?.name && (
-                <>
-                  {" "}by{" "}
-                  <span>
-                    <a href={`/posts/?author=${author.id}`}>{author.name}</a>
-                  </span>
-                </>
-              )}
-            </h5>
+    <main>
+      <JsonLd
+        id={`post-schema-${post.id}`}
+        data={buildArticleGraph({
+          slug: post.slug,
+          title: cleanTitle,
+          description: cleanDescription,
+          datePublished: post.date,
+          dateModified: post.modified,
+          wordCount,
+          authorName: author?.name,
+          category: category
+            ? { id: category.id, name: decodeHtmlEntities(category.name) }
+            : undefined,
+          tags: tags.map((t) => t.name),
+          imageUrl: featuredMedia?.source_url,
+        })}
+      />
 
-            {category && (
-              <Link
-                href={`/posts/?category=${category.id}`}
-                className={cn(
-                  badgeVariants({ variant: "outline" }),
-                  "no-underline!"
-                )}
-              >
-                {category.name}
-              </Link>
-            )}
-          </div>
-          {featuredMedia?.source_url && (
-            <div className="h-96 my-12 md:h-[500px] overflow-hidden flex items-center justify-center border rounded-lg bg-accent/25">
-              {/* eslint-disable-next-line */}
-              <img
-                className="w-full h-full object-cover"
-                src={featuredMedia.source_url}
-                alt={post.title.rendered}
-                width={1200}
-                height={630}
-                loading="eager"
-              />
-            </div>
-          )}
-        </Prose>
-
-        <Article dangerouslySetInnerHTML={{ __html: post.content.rendered }} />
-      </Container>
-    </Section>
+      <PostArticleLayout
+        postSlug={post.slug}
+        title={cleanTitle}
+        dateFormatted={dateFormatted}
+        author={author ? { id: author.id, name: author.name } : undefined}
+        category={
+          category
+            ? { id: category.id, name: decodeHtmlEntities(category.name) }
+            : undefined
+        }
+        tags={tags}
+        featuredImage={
+          featuredMedia?.source_url
+            ? {
+                url: featuredMedia.source_url,
+                alt: featuredMedia.alt_text || cleanTitle,
+              }
+            : undefined
+        }
+        processedHtml={processedHtml}
+        headings={headings}
+        quickReading={quickReading}
+        relatedProducts={relatedProducts}
+        relatedPosts={relatedPosts}
+      />
+    </main>
   );
 }

@@ -16,19 +16,29 @@ const categoryOrder = [
   "SF6 Analysis",
   "SF6 Treatment",
   "SF6 Leakage & Monitoring",
+  "SF6 Vacuuming",
+  "SF6 Filling",
   "Kitting & Valves",
 ];
-const categories = categoryOrder.map((name) => ({
-  id: name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""),
-  name,
-  links: products
-    .filter((product) => product.category === name)
-    .map((product) => ({
-      model: product.model,
-      label: product.name,
-      href: `/products/${product.slug}`,
-    })),
-}));
+const categoryLandingRoutes: Partial<Record<string, string>> = {
+  "SF6 Recovery": "/products/sf6-recovery",
+  "SF6 Treatment": "/products/sf6-treatment",
+};
+const categories = categoryOrder.map((name) => {
+  const id = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return {
+    id,
+    name,
+    href: categoryLandingRoutes[name],
+    links: products
+      .filter((product) => product.category === name)
+      .map((product) => ({
+        model: product.model,
+        label: product.name,
+        href: `/products/${product.slug}`,
+      })),
+  };
+});
 
 const productHref = (item: { href: string }) => item.href;
 
@@ -272,22 +282,39 @@ export function Nav({
                 </Link>
               </div>
               <div className="space-y-1">
-                {categories.map((category, index) => (
-                  <button
-                    key={category.name}
-                    type="button"
-                    onMouseEnter={() => setActiveProductCategory(index)}
-                    onClick={() => setActiveProductCategory(index)}
-                    className={`flex w-full items-center justify-between rounded-xl border p-3.5 text-left text-sm font-bold transition-colors ${
-                      activeProductCategory === index
-                        ? "border-sky-400 bg-sky-50 text-[#003a79]"
-                        : "border-transparent text-slate-800 hover:bg-slate-50"
-                    }`}
-                  >
-                    {category.name}
-                    <ChevronRight size={16} />
-                  </button>
-                ))}
+                {categories.map((category, index) =>
+                  category.href ? (
+                    <Link
+                      key={category.name}
+                      href={category.href}
+                      onMouseEnter={() => setActiveProductCategory(index)}
+                      onClick={() => setOpenMenu(null)}
+                      className={`flex w-full items-center justify-between rounded-xl border p-3.5 text-left text-sm font-bold transition-colors ${
+                        activeProductCategory === index
+                          ? "border-sky-400 bg-sky-50 text-[#003a79]"
+                          : "border-transparent text-slate-800 hover:bg-slate-50"
+                      }`}
+                    >
+                      {category.name}
+                      <ChevronRight size={16} />
+                    </Link>
+                  ) : (
+                    <button
+                      key={category.name}
+                      type="button"
+                      onMouseEnter={() => setActiveProductCategory(index)}
+                      onClick={() => setActiveProductCategory(index)}
+                      className={`flex w-full items-center justify-between rounded-xl border p-3.5 text-left text-sm font-bold transition-colors ${
+                        activeProductCategory === index
+                          ? "border-sky-400 bg-sky-50 text-[#003a79]"
+                          : "border-transparent text-slate-800 hover:bg-slate-50"
+                      }`}
+                    >
+                      {category.name}
+                      <ChevronRight size={16} />
+                    </button>
+                  )
+                )}
               </div>
             </aside>
             <div className="flex-1">
@@ -297,11 +324,24 @@ export function Nav({
                     Product Category
                   </p>
                   <h3 className="mt-1 text-2xl font-bold text-[#0b1b3d]">
-                    {categories[activeProductCategory].name}
+                    {categories[activeProductCategory].href ? (
+                      <Link
+                        href={categories[activeProductCategory].href}
+                        onClick={() => setOpenMenu(null)}
+                        className="transition hover:text-[#003a79] hover:underline"
+                      >
+                        {categories[activeProductCategory].name}
+                      </Link>
+                    ) : (
+                      categories[activeProductCategory].name
+                    )}
                   </h3>
                 </div>
                 <Link
-                  href={`/products?category=${categories[activeProductCategory].id}`}
+                  href={
+                    categories[activeProductCategory].href ??
+                    `/products?category=${categories[activeProductCategory].id}`
+                  }
                   onClick={() => setOpenMenu(null)}
                   className="text-sm font-bold text-[#003a79] hover:text-[#00a6df]"
                 >
@@ -312,26 +352,45 @@ export function Nav({
                   →
                 </Link>
               </div>
-              <div className="grid grid-cols-2 gap-4">
-                {categories[activeProductCategory].links.map((item) => (
+              {categories[activeProductCategory].links.length > 0 ? (
+                <div className="grid grid-cols-2 gap-4">
+                  {categories[activeProductCategory].links.map((item) => (
+                    <Link
+                      href={productHref(item)}
+                      key={`${item.model}-${item.label}`}
+                      onClick={() => setOpenMenu(null)}
+                      className="group flex min-h-24 items-center justify-between rounded-xl border border-slate-200 bg-white p-5 transition hover:border-[#003a79] hover:shadow-sm"
+                    >
+                      <div>
+                        <p className="text-xs font-bold uppercase tracking-wide text-[#00a6df]">
+                          {item.model}
+                        </p>
+                        <p className="mt-1.5 font-bold leading-snug text-[#0b1b3d] group-hover:text-[#003a79]">
+                          {item.label}
+                        </p>
+                      </div>
+                      <ChevronRight className="ml-4 shrink-0 text-slate-400 group-hover:text-[#003a79]" />
+                    </Link>
+                  ))}
+                </div>
+              ) : (
+                <div className="rounded-xl border border-dashed border-slate-300 bg-slate-50/70 p-6">
+                  <p className="text-sm font-bold text-[#0b1b3d]">
+                    {categories[activeProductCategory].name} equipment coming soon
+                  </p>
+                  <p className="mt-1.5 text-xs leading-5 text-slate-600">
+                    Need dedicated {categories[activeProductCategory].name.toLowerCase()} solutions? Contact our engineers for specifications and custom configurations.
+                  </p>
                   <Link
-                    href={productHref(item)}
-                    key={`${item.model}-${item.label}`}
+                    href="/contact"
                     onClick={() => setOpenMenu(null)}
-                    className="group flex min-h-24 items-center justify-between rounded-xl border border-slate-200 bg-white p-5 transition hover:border-[#003a79] hover:shadow-sm"
+                    className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-[#003a79] hover:text-[#00a6df]"
                   >
-                    <div>
-                      <p className="text-xs font-bold uppercase tracking-wide text-[#00a6df]">
-                        {item.model}
-                      </p>
-                      <p className="mt-1.5 font-bold leading-snug text-[#0b1b3d] group-hover:text-[#003a79]">
-                        {item.label}
-                      </p>
-                    </div>
-                    <ChevronRight className="ml-4 shrink-0 text-slate-400 group-hover:text-[#003a79]" />
+                    Contact Engineering Team
+                    <ChevronRight size={14} />
                   </Link>
-                ))}
-              </div>
+                </div>
+              )}
               <Link
                 href="/products"
                 onClick={() => setOpenMenu(null)}
@@ -505,44 +564,87 @@ export function Nav({
                     const isL2Open = mobileL2 === l2Key;
                     return (
                       <div key={category.id}>
-                        <button
-                          type="button"
-                          onClick={() => toggleMobileL2(l2Key)}
-                          aria-expanded={isL2Open}
-                          className={`flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-left text-sm font-bold transition ${
-                            isL2Open
-                              ? "bg-slate-100 text-[#003a79]"
-                              : "text-slate-800 hover:bg-slate-50"
-                          }`}
-                        >
-                          <span>{category.name}</span>
-                          <ChevronDown
-                            size={16}
-                            className={`shrink-0 transition-transform duration-200 ${
-                              isL2Open ? "rotate-180 text-[#003a79]" : "text-slate-400"
+                        {category.href ? (
+                          <div
+                            className={`flex w-full items-center justify-between rounded-lg transition ${
+                              isL2Open
+                                ? "bg-slate-100 text-[#003a79]"
+                                : "text-slate-800 hover:bg-slate-50"
                             }`}
-                          />
-                        </button>
+                          >
+                            <Link
+                              href={category.href}
+                              onClick={closeMobileMenu}
+                              className="flex-1 px-3 py-2.5 text-left text-sm font-bold hover:text-[#003a79]"
+                            >
+                              {category.name}
+                            </Link>
+                            <button
+                              type="button"
+                              onClick={() => toggleMobileL2(l2Key)}
+                              aria-label={`Expand ${category.name} products`}
+                              aria-expanded={isL2Open}
+                              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-slate-500 hover:text-[#003a79]"
+                            >
+                              <ChevronDown
+                                size={16}
+                                className={`shrink-0 transition-transform duration-200 ${
+                                  isL2Open ? "rotate-180 text-[#003a79]" : "text-slate-400"
+                                }`}
+                              />
+                            </button>
+                          </div>
+                        ) : (
+                          <button
+                            type="button"
+                            onClick={() => toggleMobileL2(l2Key)}
+                            aria-expanded={isL2Open}
+                            className={`flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-left text-sm font-bold transition ${
+                              isL2Open
+                                ? "bg-slate-100 text-[#003a79]"
+                                : "text-slate-800 hover:bg-slate-50"
+                            }`}
+                          >
+                            <span>{category.name}</span>
+                            <ChevronDown
+                              size={16}
+                              className={`shrink-0 transition-transform duration-200 ${
+                                isL2Open ? "rotate-180 text-[#003a79]" : "text-slate-400"
+                              }`}
+                            />
+                          </button>
+                        )}
 
                         {/* Level 3: Individual Products */}
                         {isL2Open && (
                           <div className="my-1 ml-3 space-y-0.5 border-l border-slate-200 pl-3">
-                            {category.links.map((item) => (
+                            {category.links.length > 0 ? (
+                              category.links.map((item) => (
+                                <Link
+                                  key={`${item.model}-${item.label}`}
+                                  href={productHref(item)}
+                                  onClick={closeMobileMenu}
+                                  className="flex items-center justify-between rounded-lg px-2.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#003a79]"
+                                >
+                                  <span className="pr-2 leading-5">
+                                    <strong className="mr-1.5 font-bold text-[#00a6df]">
+                                      {item.model}
+                                    </strong>
+                                    {item.label}
+                                  </span>
+                                  <ChevronRight size={14} className="shrink-0 text-slate-400" />
+                                </Link>
+                              ))
+                            ) : (
                               <Link
-                                key={`${item.model}-${item.label}`}
-                                href={productHref(item)}
+                                href="/contact"
                                 onClick={closeMobileMenu}
-                                className="flex items-center justify-between rounded-lg px-2.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#003a79]"
+                                className="flex items-center justify-between rounded-lg px-2.5 py-2 text-xs font-semibold text-slate-500 hover:bg-slate-50 hover:text-[#003a79]"
                               >
-                                <span className="pr-2 leading-5">
-                                  <strong className="mr-1.5 font-bold text-[#00a6df]">
-                                    {item.model}
-                                  </strong>
-                                  {item.label}
-                                </span>
+                                <span>Coming soon · Contact Us</span>
                                 <ChevronRight size={14} className="shrink-0 text-slate-400" />
                               </Link>
-                            ))}
+                            )}
                           </div>
                         )}
                       </div>

@@ -163,7 +163,10 @@
       "Front View",
       "Front-Right Angle View",
       "Front-Left Angle View"
-    ]
+    ],
+    "brochure": "/brochures/la912-high-accuracy-sf6-gas-analyzer.pdf",
+    "brochureFilename": "LA912 High-accuracy SF6 Gas Analyzer.pdf",
+    "cataloguePdf": "/downloads/catalogues/la912-high-accuracy-sf6-gas-analyzer.pdf"
   },
   {
     "slug": "la913-sf6-gas-analyzer-with-pump-back-system",
@@ -325,7 +328,10 @@
       "Open Case Left-Angle View",
       "Open Case Front View",
       "Closed Trolley Case View"
-    ]
+    ],
+    "brochure": "/brochures/la913-sf6-gas-analyzer-with-pump-back-system.pdf",
+    "brochureFilename": "LA913 SF6 Gas Analyzer with Pump-back System.pdf",
+    "cataloguePdf": "/downloads/catalogues/la913-sf6-gas-analyzer-with-pump-back-system.pdf"
   },
   {
     "slug": "la915-smart-sf6-gas-analyzer",
@@ -471,7 +477,10 @@
       "Side Port View",
       "Front Panel View",
       "Front Stand-Tilted View"
-    ]
+    ],
+    "brochure": "/brochures/la915-smart-sf6-gas-analyzer.pdf",
+    "brochureFilename": "LA915 Smart SF6 Gas Analyzer.pdf",
+    "cataloguePdf": "/downloads/catalogues/la915-smart-sf6-gas-analyzer.pdf"
   },
   {
     "slug": "lk-jfp-sf6-filling-and-pressure-control-set",
@@ -558,7 +567,10 @@
     "imageLabels": [
       "Pressure Regulator Assembly View",
       "High-Pressure Filling Hose View"
-    ]
+    ],
+    "brochure": "/brochures/lk-jfp-sf6-filling-and-pressure-control-set.pdf",
+    "brochureFilename": "LK JFP SF6 Filling and Pressure Control Set.pdf",
+    "cataloguePdf": "/downloads/catalogues/lk-jfp-sf6-filling-and-pressure-control-set.pdf"
   },
   {
     "slug": "ll31-refrigerant-leak-detector",
@@ -692,7 +704,10 @@
       "Front-Left Angle View",
       "Three-Quarter Angle View",
       "Bottom-Up Perspective View"
-    ]
+    ],
+    "brochure": "/brochures/ll31-refrigerant-leak-detector.pdf",
+    "brochureFilename": "LL31 Refrigerant Leak Detector.pdf",
+    "cataloguePdf": "/downloads/catalogues/ll31-refrigerant-leak-detector.pdf"
   },
   {
     "slug": "ll32-sf6-infrared-leak-detector",
@@ -830,7 +845,10 @@
       "Rear View",
       "Left-Side Profile View",
       "Right-Side Profile View"
-    ]
+    ],
+    "brochure": "/brochures/ll32-sf6-infrared-leak-detector.pdf",
+    "brochureFilename": "LL32 SF6 Infrared Leak Detector.pdf",
+    "cataloguePdf": "/downloads/catalogues/ll32-sf6-infrared-leak-detector.pdf"
   },
   {
     "slug": "ll33-infrared-refrigerant-leak-detector",
@@ -972,7 +990,10 @@
       "Front-Right Angle View",
       "Front-Left Angle View",
       "Side Profile View"
-    ]
+    ],
+    "brochure": "/brochures/ll33-infrared-refrigerant-leak-detector.pdf",
+    "brochureFilename": "LL33 Infrared Refrigerant Leak Detector.pdf",
+    "cataloguePdf": "/downloads/catalogues/ll33-infrared-refrigerant-leak-detector.pdf"
   },
   {
     "slug": "ll34-fixed-sf6-room-monitor",
@@ -983,6 +1004,7 @@
     "tag": "Dual-wavelength NDIR · Remote Monitoring",
     "description": "Fixed monitor for continuous SF6, O2, temperature and humidity monitoring in GIS and switchgear rooms.",
     "images": [
+      "/pics/products/single/ll34-fixed-sf6-room-monitor/ll34-fixed-sf6-room-monitor-control-host-and-sensor-overview.webp",
       "/pics/products/single/ll34-fixed-sf6-room-monitor/ll34-fixed-sf6-room-monitor-front-view.webp",
       "/pics/products/single/ll34-fixed-sf6-room-monitor/ll34-fixed-sf6-room-monitor-front-left-angle-view.webp",
       "/pics/products/single/ll34-fixed-sf6-room-monitor/ll34-fixed-sf6-room-monitor-front-right-angle-view.webp"
@@ -1125,10 +1147,14 @@
       ]
     ],
     "imageLabels": [
+      "Control Host & Sensor Overview",
       "Front View",
       "Front-Left Angle View",
       "Front-Right Angle View"
-    ]
+    ],
+    "brochure": "/brochures/ll34-fixed-sf6-room-monitor.pdf",
+    "brochureFilename": "LL34 Fixed SF6 Room Monitor.pdf",
+    "cataloguePdf": "/downloads/catalogues/ll34-fixed-sf6-room-monitor.pdf"
   },
   {
     "slug": "lr051-compact-sf6-service-unit",
@@ -1256,7 +1282,10 @@
       "Left Side View",
       "Rear View",
       "Right Side View"
-    ]
+    ],
+    "brochure": "/brochures/lr051-compact-sf6-service-unit.pdf",
+    "brochureFilename": "LR051 Compact SF6 Service Unit.pdf",
+    "cataloguePdf": "/downloads/catalogues/lr051-compact-sf6-service-unit.pdf"
   },
   {
     "slug": "lr151-mv-hv-sf6-gas-handling-unit",
@@ -1396,7 +1425,10 @@
       "Right Side View",
       "Front Control Panel View",
       "Left Side View"
-    ]
+    ],
+    "brochure": "/brochures/lr151-mv-hv-sf6-gas-handling-unit.pdf",
+    "brochureFilename": "LR151 MVHV SF6 Gas Handling Unit.pdf",
+    "cataloguePdf": "/downloads/catalogues/lr151-mv-hv-sf6-gas-handling-unit.pdf"
   },
   {
     "slug": "lr391-high-capacity-sf6-gas-handling-unit",
@@ -1527,7 +1559,10 @@
       "Right Side View",
       "Front Control Panel View",
       "Front-Right Three-Quarter View"
-    ]
+    ],
+    "brochure": "/brochures/lr391-high-capacity-sf6-gas-handling-unit.pdf",
+    "brochureFilename": "LR391 High Capacity SF6 Gas Handling Unit.pdf",
+    "cataloguePdf": "/downloads/catalogues/lr391-high-capacity-sf6-gas-handling-unit.pdf"
   },
   {
     "slug": "lt101j-centralized-sf6-recovery-and-treatment-system",
@@ -1676,7 +1711,10 @@
       "Full System Front View",
       "Full System Right-Angle View",
       "Full System Three-Quarter View"
-    ]
+    ],
+    "brochure": "/brochures/lt101j-centralized-sf6-recovery-and-treatment-system.pdf",
+    "brochureFilename": "LT101J Centralized SF6 Recovery and Treatment System.pdf",
+    "cataloguePdf": "/downloads/catalogues/lt101j-centralized-sf6-recovery-and-treatment-system.pdf"
   },
   {
     "slug": "lt300j-sf6-recovery-and-rectification-system",
@@ -1818,7 +1856,10 @@
       "Left End View",
       "Front Side View",
       "Rear Side View"
-    ]
+    ],
+    "brochure": "/brochures/lt300j-sf6-recovery-and-rectification-system.pdf",
+    "brochureFilename": "LT300J SF6 Recovery and Rectification System.pdf",
+    "cataloguePdf": "/downloads/catalogues/lt300j-sf6-recovery-and-rectification-system.pdf"
   },
   {
     "slug": "lt1000-uhv-gis-sf6-gas-handling-system",
@@ -1946,7 +1987,10 @@
       "Side Profile View",
       "Front-Left Three-Quarter View",
       "Rear-Left Three-Quarter View"
-    ]
+    ],
+    "brochure": "/brochures/lt1000-uhv-gis-sf6-gas-handling-system.pdf",
+    "brochureFilename": "LT1000 UHV GIS SF6 Gas Handling System.pdf",
+    "cataloguePdf": "/downloads/catalogues/lt1000-uhv-gis-sf6-gas-handling-system.pdf"
   },
   {
     "slug": "lt1001-mobile-integrated-mobile-sf6-service-workstation",
@@ -2076,6 +2120,643 @@
       "Rear Three-Quarter Deployed View",
       "Front-Left Deployed View",
       "Full Profile View"
+    ],
+    "brochure": "/brochures/lt1001-mobile-integrated-mobile-sf6-service-workstation.pdf",
+    "brochureFilename": "LT1001 Integrated Mobile SF6 Service Workstation.pdf",
+    "cataloguePdf": "/downloads/catalogues/lt1001-mobile-integrated-mobile-sf6-service-workstation.pdf"
+  },
+  {
+    "slug": "lr-a-modular-sf6-gas-service-cart",
+    "folder": "LR-A Modular SF6 Gas Service Cart",
+    "model": "LR-A",
+    "name": "Modular SF6 Gas Service Cart",
+    "category": "SF6 Recovery",
+    "tag": "Modular Gas Handling · SF6 Gas Recovery",
+    "description": "Modular SF6 service cart combining oil-free gas recovery, negative-pressure recovery, evacuation and refilling for switchgear maintenance.",
+    "images": [
+      "/pics/products/single/lr-a-modular-sf6-gas-service-cart/lr-a-modular-sf6-gas-service-cart-front-three-quarter-view.webp",
+      "/pics/products/single/lr-a-modular-sf6-gas-service-cart/lr-a-modular-sf6-gas-service-cart-side-view.webp",
+      "/pics/products/single/lr-a-modular-sf6-gas-service-cart/lr-a-modular-sf6-gas-service-cart-side-oblique-overview.webp",
+      "/pics/products/single/lr-a-modular-sf6-gas-service-cart/lr-a-modular-sf6-gas-service-cart-back-oblique-overview.webp"
+    ],
+    "imageLabels": [
+      "Front Three-Quarter View",
+      "Side View",
+      "Side Oblique Overview",
+      "Back Oblique Overview"
+    ],
+    "cataloguePdf": "/downloads/catalogues/lr-a-modular-sf6-gas-service-cart.pdf",
+    "keySpecifications": [
+      [
+        "4 m³/h",
+        "Recovery Rate (Oil-Free)"
+      ],
+      [
+        "50 bar",
+        "Final Compression Pressure"
+      ],
+      [
+        "7.2 m³/h (≤1 mbar)",
+        "Negative-Pressure Recovery"
+      ],
+      [
+        "17 m³/h (≤1 mbar)",
+        "Evacuation Capacity"
+      ]
+    ],
+    "specifications": [
+      [
+        "Recovery rate: 4 m³/h, final pressure: 50 bar",
+        "Oil-free compressor"
+      ],
+      [
+        "Pumping speed: 7.2 m³/h, final vacuum ≤ 1 mbar",
+        "Vacuum compressor"
+      ],
+      [
+        "Pumping speed: 17 m³/h, final vacuum ≤ 1 mbar",
+        "Vacuum pump"
+      ],
+      [
+        "1P",
+        "Refrigeration unit"
+      ],
+      [
+        "Removes moisture, decomposition products and dust",
+        "Filter"
+      ],
+      [
+        "DN20 hose, 10 m, both ends with DN20 self-sealing connector; DN13 hose, 5 m, one end with ball valve and cylinder valve, the other end with DN20 self-sealing coupling",
+        "Recovery hose"
+      ],
+      [
+        "Three-phase five-core, AC 380 V, 50/60 Hz; AC 220 V, 60 Hz; custom configurations available on request",
+        "Power supply"
+      ],
+      [
+        "1230 × 630 × 970 mm",
+        "Combined dimension"
+      ],
+      [
+        "630 × 500 × 532 mm",
+        "Individual module dimension"
+      ],
+      [
+        "275 kg",
+        "Weight"
+      ]
+    ],
+    "applications": [
+      "SF6 recovery and refilling for 10–40.5 kV switchgear",
+      "Recovery of residual SF6 from laboratory equipment",
+      "SF6 recovery from switchgear used in high-speed rail and subway systems"
+    ],
+    "features": [
+      "Modular design for independent or combined operation",
+      "Oil-free compressor for SF6 gas recovery",
+      "Vacuum compressor for negative-pressure recovery",
+      "Separate vacuum pump for equipment evacuation",
+      "Filter for moisture, decomposition products and dust",
+      "Optional cooling methods for different ambient temperatures"
+    ],
+    "overview": [
+      "Modular gas handling",
+      "The LR-A consists of functional modules that can operate independently or in combination, depending on the gas-handling task.",
+      "The unit supports SF6 recovery and refilling for switchgear and pressure vessels.",
+      "Recovery and evacuation",
+      "An oil-free compressor provides a recovery rate of 4 m³/h and a final pressure of 50 bar. A vacuum compressor with a pumping speed of 7.2 m³/h supports negative-pressure recovery, with a specified final vacuum of ≤1 mbar. A separate 17 m³/h vacuum pump, also rated for a final vacuum of ≤1 mbar, is provided for evacuation.",
+      "Field configuration",
+      "Cooling options are available for different ambient temperatures."
+    ],
+    "faq": [
+      [
+        "What is the LR-A Modular SF6 Gas Service Cart used for?",
+        "The LR-A supports SF6 recovery, evacuation and refilling during switchgear maintenance. Typical applications include 10–40.5 kV switchgear, laboratory equipment and switchgear used in high-speed rail and subway systems."
+      ],
+      [
+        "Can the LR-A modules operate independently?",
+        "Yes. The LR-A has a modular design that allows its functional modules to operate independently or in combination, depending on the gas-handling task."
+      ],
+      [
+        "What is the difference between SF6 recovery and evacuation on the LR-A?",
+        "SF6 recovery transfers gas from the equipment through an oil-free compressor. A separate vacuum compressor supports negative-pressure gas recovery. The dedicated vacuum pump evacuates the equipment before refilling. The recovery compressor operates at 4 m³/h, while the vacuum compressor and evacuation pump have pumping speeds of 7.2 m³/h and 17 m³/h, respectively."
+      ],
+      [
+        "Does the LR-A include gas filtration?",
+        "Yes. The LR-A includes a filter designed to remove moisture, decomposition products and dust during gas handling."
+      ],
+      [
+        "Can the LR-A be configured for different operating conditions?",
+        "The LR-A offers optional cooling methods for different ambient temperatures. Its listed power-supply configurations include AC 380 V at 50/60 Hz and AC 220 V at 60 Hz. Custom configurations are available on request."
+      ]
+    ]
+  },
+  {
+    "slug": "lr-m-mini-sf6-gas-recovery-device",
+    "folder": "LR-M Mini SF6 Gas Recovery Device",
+    "model": "LR-M",
+    "name": "Mini SF6 Gas Recovery Device",
+    "category": "SF6 Recovery",
+    "tag": "Compact Recovery",
+    "description": "A compact SF6 recovery unit for gas-insulated equipment maintenance, featuring self-sealing connections and flexible external cylinder placement.",
+    "images": [
+      "/pics/products/single/lr-m-mini-sf6-gas-recovery-device/lr-m-mini-sf6-gas-recovery-device-front-three-quarter-view.webp",
+      "/pics/products/single/lr-m-mini-sf6-gas-recovery-device/lr-m-mini-sf6-gas-recovery-device-overview.webp",
+      "/pics/products/single/lr-m-mini-sf6-gas-recovery-device/lr-m-mini-sf6-gas-recovery-device-left-side-view.webp",
+      "/pics/products/single/lr-m-mini-sf6-gas-recovery-device/lr-m-mini-sf6-gas-recovery-device-right-side-view.webp"
+    ],
+    "imageLabels": [
+      "Front Three-Quarter View",
+      "Overview",
+      "Left Side View",
+      "Right Side View"
+    ],
+    "cataloguePdf": "/downloads/catalogues/lr-m-mini-sf6-gas-recovery-device.pdf",
+    "keySpecifications": [
+      [
+        "Up to 4 m³/h",
+        "Recovery Rate"
+      ],
+      [
+        "≤1%",
+        "Annual Leakage Rate"
+      ],
+      [
+        "2 × 5 m DN20",
+        "Self-Sealing Hoses"
+      ],
+      [
+        "380 V / 220 V",
+        "50 Hz Power Supply"
+      ]
+    ],
+    "specifications": [
+      [
+        "4 m³/h (Max)",
+        "Recovery rate"
+      ],
+      [
+        "≤ 1%",
+        "Leakage rate per year"
+      ],
+      [
+        "5 m wire-braided hose, both ends with DN20 self-sealing connector",
+        "Hose 1"
+      ],
+      [
+        "5 m wire-braided hose, one end with DN20 self-sealing connector, the other end with ball valve and cylinder valve (W 21.8 × 1/14, CGA 590, G5/8 or BS8)",
+        "Hose 2"
+      ],
+      [
+        "-10°C to +40°C",
+        "Operating temperature"
+      ],
+      [
+        "≤ 85% (non-condensation)",
+        "Relative humidity"
+      ],
+      [
+        "380 V / 220 V, 50 Hz (customizable on request)",
+        "Power Supply"
+      ],
+      [
+        "3 kW (Max)",
+        "Power"
+      ],
+      [
+        "1100 × 850 × 800 mm",
+        "Dimension (L × W × H)"
+      ],
+      [
+        "120 kg",
+        "Weight"
+      ]
+    ],
+    "applications": [
+      "SF6 recovery from gas-insulated switchgear, transformers and busbar equipment during maintenance",
+      "SF6 recovery using an external storage cylinder when the cylinder cannot be positioned close to the equipment"
+    ],
+    "features": [
+      "Frequency converter for 380 V or 220 V external power supplies",
+      "Self-sealing connectors for simple, reliable connections",
+      "Inlet and outlet pressure gauges",
+      "Pressure switches and a one-way valve at the compressor outlet",
+      "Built-in pressure reducer in the gas inlet line"
+    ],
+    "overview": [
+      "Compact Gas Recovery",
+      "The LR-M is a compact unit for recovering SF6 from gas-insulated electrical equipment, including switchgear, transformers and busbar equipment. Its compact size makes it suitable for maintenance work where larger recovery equipment is difficult to accommodate.",
+      "An external storage cylinder can be connected for gas recovery when the cylinder is located away from the equipment.",
+      "Connections and Pressure Monitoring",
+      "Self-sealing connectors are provided for connection to the gas-handling lines. Pressure gauges at the inlet and outlet allow operators to monitor pressure during recovery.",
+      "A frequency converter allows operation with either a 380 V or 220 V external power supply. Pressure switches and a one-way valve are installed at the compressor outlet. A built-in pressure reducer controls pressure in the gas inlet line."
+    ],
+    "faq": [
+      [
+        "What equipment can the LR-M recover SF6 from?",
+        "The LR-M is designed for SF6 recovery during maintenance of gas-insulated switchgear, transformers and busbar equipment. Its compact construction makes it suitable for locations where larger recovery units are difficult to accommodate."
+      ],
+      [
+        "What is the maximum SF6 recovery rate of the LR-M?",
+        "The LR-M has a maximum recovery rate of 4 m³/h. Actual recovery time depends on the gas quantity, connecting hoses and operating conditions."
+      ],
+      [
+        "Can the LR-M recover SF6 into an external storage cylinder?",
+        "Yes. The LR-M supports recovery into an external storage cylinder, including situations where the cylinder cannot be positioned close to the equipment. Its hose connections include DN20 self-sealing couplings and cylinder valve options."
+      ],
+      [
+        "How does the LR-M monitor and control pressure during recovery?",
+        "Pressure gauges at the inlet and outlet allow operators to monitor operating pressure. The device also includes pressure switches, a one-way valve at the compressor outlet and a built-in pressure reducer in the gas inlet line."
+      ],
+      [
+        "What power supply does the LR-M require?",
+        "The LR-M supports 380 V or 220 V, 50 Hz power supplies through a frequency converter. The listed maximum power is 3 kW. Custom power configurations are available according to customer requirements."
+      ]
+    ]
+  },
+  {
+    "slug": "lf-s-plus-sf6-evacuation-and-filling-device",
+    "folder": "LF-S+ SF6 Evacuation and Filling Device",
+    "model": "LF-S+",
+    "name": "SF6 Evacuation and Filling Device",
+    "category": "SF6 Filling",
+    "tag": "Evacuation · Filling",
+    "description": "A mobile SF6 evacuation and filling unit with integrated vacuum control and cylinder heating for on-site switchgear maintenance.",
+    "images": [
+      "/pics/products/single/lf-s-plus-sf6-evacuation-and-filling-device/lf-s-plus-sf6-evacuation-and-filling-device-front-three-quarter-view.webp",
+      "/pics/products/single/lf-s-plus-sf6-evacuation-and-filling-device/lf-s-plus-sf6-evacuation-and-filling-device-front-view.webp",
+      "/pics/products/single/lf-s-plus-sf6-evacuation-and-filling-device/lf-s-plus-sf6-evacuation-and-filling-device-left-side-view.webp",
+      "/pics/products/single/lf-s-plus-sf6-evacuation-and-filling-device/lf-s-plus-sf6-evacuation-and-filling-device-back-view.webp",
+      "/pics/products/single/lf-s-plus-sf6-evacuation-and-filling-device/lf-s-plus-sf6-evacuation-and-filling-device-back-oblique-view.webp"
+    ],
+    "imageLabels": [
+      "Front Three-Quarter View",
+      "Front View",
+      "Left Side View",
+      "Back View",
+      "Back Oblique View"
+    ],
+    "cataloguePdf": "/downloads/catalogues/lf-s-plus-sf6-evacuation-and-filling-device.pdf",
+    "keySpecifications": [
+      [
+        "16 / 19 m³/h",
+        "Vacuum Pump (50 / 60 Hz)"
+      ],
+      [
+        "<1 mbar",
+        "Final Vacuum"
+      ],
+      [
+        "0–10 bar",
+        "Filling Pressure Range"
+      ],
+      [
+        "220–240 V AC",
+        "50/60 Hz Single-Phase"
+      ]
+    ],
+    "specifications": [
+      [
+        "16 m³/h at 50 Hz, 19 m³/h at 60 Hz, final vacuum < 1 mbar",
+        "Vacuum pump"
+      ],
+      [
+        "0–1200 mbar",
+        "Vacuum gauge"
+      ],
+      [
+        "0–10 bar",
+        "Pressure reducer"
+      ],
+      [
+        "W 21.8 × 1/14",
+        "SF6 bottle stainless steel wire braided connection"
+      ],
+      [
+        "5 m stainless steel wire braided with DN20 and DN8 couplings",
+        "Filling hose"
+      ],
+      [
+        "DN20",
+        "Couplings"
+      ],
+      [
+        "220–240 V / 50–60 Hz, single phase",
+        "Power supply"
+      ],
+      [
+        "750 × 600 × 1460 mm",
+        "Dimension (L × W × H)"
+      ],
+      [
+        "150 kg",
+        "Weight"
+      ]
+    ],
+    "applications": [
+      "Weighing, heating and evacuating SF6 storage cylinders",
+      "Evacuating, filling and topping up SF6-insulated electrical equipment during on-site maintenance"
+    ],
+    "features": [
+      "Integrated vacuum pump with a final vacuum below 1 mbar",
+      "Digital vacuum display",
+      "Automatic vacuum stop",
+      "Anti-return valve to prevent oil backflow",
+      "Mobile cylinder-cart design for field use",
+      "Removable heating tank, replaceable with a heating belt"
+    ],
+    "overview": [
+      "Cylinder handling and preparation",
+      "The LF-S+ is a mobile unit for weighing, heating and evacuating SF6 storage cylinders. It can also evacuate SF6-insulated electrical equipment and fill the equipment with SF6 during on-site maintenance.",
+      "Vacuum Pump and Control",
+      "The integrated vacuum pump has a final vacuum below 1 mbar. A digital display indicates the vacuum level, and the unit includes an automatic vacuum-stop function.",
+      "An anti-return valve prevents oil backflow in the vacuum pump.",
+      "Mobile Design",
+      "The LF-S+ has a mobile cylinder-cart design suited to field maintenance.",
+      "The heating tank is removable and can be replaced with a heating belt."
+    ],
+    "faq": [
+      [
+        "What is the LF-S+ used for?",
+        "The LF-S+ is designed for evacuating, filling and topping up SF6-insulated electrical equipment during on-site maintenance. It also supports weighing, heating and evacuating SF6 storage cylinders."
+      ],
+      [
+        "What vacuum performance does the LF-S+ provide?",
+        "The integrated vacuum pump provides a pumping speed of 16 m³/h at 50 Hz or 19 m³/h at 60 Hz, with a specified final vacuum below 1 mbar. A digital vacuum display allows operators to monitor the vacuum level."
+      ],
+      [
+        "How does the LF-S+ control evacuation and filling?",
+        "The unit includes a digital vacuum display, an automatic vacuum-stop function and an anti-return valve to help prevent oil backflow. A pressure reducer provides an adjustable filling pressure range of 0–10 bar."
+      ],
+      [
+        "Can the LF-S+ heat SF6 cylinders?",
+        "Yes. The unit includes a removable heating tank that can be replaced with a heating belt, depending on the required configuration."
+      ],
+      [
+        "What gas connections are provided with the LF-S+?",
+        "The LF-S+ includes a 5 m stainless-steel braided filling hose with DN20 and DN8 couplings. The listed cylinder connection is W21.8 × 1/14\"."
+      ]
+    ]
+  },
+  {
+    "slug": "lf-jfc-sf6-gas-filling-and-weighing-cart",
+    "folder": "LF-JFC SF6 Gas Filling and Weighing Cart",
+    "model": "LF-JFC",
+    "name": "SF6 Gas Filling and Weighing Cart",
+    "category": "SF6 Filling",
+    "tag": "Gas Filling · Weighing",
+    "description": "A mobile SF6 filling cart with integrated cylinder weighing and adjustable pressure control for monitored gas transfer to electrical equipment.",
+    "images": [
+      "/pics/products/single/lf-jfc-sf6-gas-filling-and-weighing-cart/lf-jfc-sf6-gas-filling-and-weighing-cart-front-three-quarter-view.webp",
+      "/pics/products/single/lf-jfc-sf6-gas-filling-and-weighing-cart/lf-jfc-sf6-gas-filling-and-weighing-cart-front-view.webp",
+      "/pics/products/single/lf-jfc-sf6-gas-filling-and-weighing-cart/lf-jfc-sf6-gas-filling-and-weighing-cart-oblique-view.webp",
+      "/pics/products/single/lf-jfc-sf6-gas-filling-and-weighing-cart/lf-jfc-sf6-gas-filling-and-weighing-cart-side-oblique-view.webp"
+    ],
+    "imageLabels": [
+      "Front Three-Quarter View",
+      "Front View",
+      "Oblique View",
+      "Side Oblique View"
+    ],
+    "cataloguePdf": "/downloads/catalogues/lf-jfc-sf6-gas-filling-and-weighing-cart.pdf",
+    "keySpecifications": [
+      [
+        "0–200 kg",
+        "Real-Time Weighing Capacity"
+      ],
+      [
+        "Up to 48 h",
+        "Battery-Powered Weighing"
+      ],
+      [
+        "DN13, 3 m",
+        "Filling Hose"
+      ],
+      [
+        "4 Options",
+        "CGA 590 · W21.8 · G5/8 · BS8"
+      ]
+    ],
+    "specifications": [
+      [
+        "0–200 kg",
+        "Weighing scale"
+      ],
+      [
+        "Battery-powered; up to 48 hours of continuous operation",
+        "Weighing function"
+      ],
+      [
+        "For adjusting filling pressure",
+        "Pressure regulating valve"
+      ],
+      [
+        "CGA 590, W21.8 × 1/14, G5/8, BS8",
+        "Cylinder couplings"
+      ],
+      [
+        "DN13, 3 m",
+        "Filling hose"
+      ],
+      [
+        "10 m (for heating and charging the battery)",
+        "Power cable"
+      ],
+      [
+        "Heating: 220 V AC, 50 Hz",
+        "Power supply"
+      ],
+      [
+        "620 × 580 × 1360 mm",
+        "Dimension (L × W × H)"
+      ],
+      [
+        "60 kg",
+        "Weight"
+      ],
+      [
+        "English-language manual",
+        "Manual"
+      ],
+      [
+        "Optional",
+        "Heating belt"
+      ],
+      [
+        "Gas cylinder not included",
+        "Notes"
+      ]
+    ],
+    "applications": [
+      "Filling gas compartments with SF6 from storage cylinders while monitoring cylinder weight in real time"
+    ],
+    "features": [
+      "Built-in weighing system with real-time cylinder weight display",
+      "Two pressure gauges for cylinder pressure and the set filling pressure",
+      "Pressure regulating valve for SF6 filling",
+      "Optional heating belt for cylinder heating",
+      "Mobile cylinder-cart design",
+      "Cylinder coupling options: CGA 590, W21.8 × 1/14, G5/8 and BS8"
+    ],
+    "overview": [
+      "Filling with real-time weighing",
+      "The LF-JFC transfers SF6 from a gas cylinder to a gas compartment while monitoring cylinder weight in real time.",
+      "The built-in weighing system has a range of 0–200 kg and displays changes in cylinder weight during filling.",
+      "Pressure control",
+      "One pressure gauge indicates cylinder pressure, while the other indicates the set filling pressure.",
+      "A pressure regulating valve is used to adjust the pressure during filling. The unit is supplied with a 3 m DN13 filling hose.",
+      "Cylinder handling",
+      "The LF-JFC has a mobile cylinder-cart design for on-site SF6 filling. An optional heating belt is available for cylinder heating and requires a 220 V AC, 50 Hz power supply.",
+      "The weighing system is battery-powered and supports up to 48 hours of continuous operation. Battery charging requires a 220 V power supply."
+    ],
+    "faq": [
+      [
+        "Can the LF-JFC monitor how much SF6 is transferred during filling?",
+        "Yes. The built-in weighing system displays cylinder weight in real time. Operators can compare the weight before and after filling to determine the amount of SF6 transferred."
+      ],
+      [
+        "How does the LF-JFC control filling pressure?",
+        "The cart includes a pressure regulating valve and two pressure gauges. One gauge indicates cylinder pressure, while the other displays the set filling pressure."
+      ],
+      [
+        "Does the weighing system require a continuous external power supply?",
+        "No. The weighing system is battery-powered and supports up to 48 hours of continuous operation. A 220 V power supply is required for charging."
+      ],
+      [
+        "Can the LF-JFC heat an SF6 cylinder during filling?",
+        "Yes. An optional heating belt is available for cylinder heating and requires a 220 V AC, 50 Hz power supply. The heating belt is not part of the standard configuration."
+      ],
+      [
+        "Is the gas cylinder included with the LF-JFC?",
+        "No. The gas cylinder is not included. The cart supports cylinder coupling options including CGA 590, W21.8 × 1/14, G5/8 and BS8."
+      ]
+    ]
+  },
+  {
+    "slug": "lr-p-portable-sf6-recovery-device",
+    "folder": "LR-P Portable SF6 Recovery Device",
+    "model": "LR-P",
+    "name": "Portable SF6 Recovery Device",
+    "category": "SF6 Recovery",
+    "tag": "Portable Recovery",
+    "description": "A compact, manually controlled unit for recovering SF6 into an external cylinder, evacuating air from electrical equipment, and refilling equipment from a cylinder.",
+    "images": [
+      "/pics/products/single/lr-p-portable-sf6-recovery-device/lr-p-portable-sf6-recovery-device-overview.webp",
+      "/pics/products/single/lr-p-portable-sf6-recovery-device/lr-p-portable-sf6-recovery-device-front-view.webp",
+      "/pics/products/single/lr-p-portable-sf6-recovery-device/lr-p-portable-sf6-recovery-device-side-view.webp"
+    ],
+    "imageLabels": [
+      "Overview",
+      "Front View",
+      "Side View"
+    ],
+    "cataloguePdf": "/downloads/catalogues/lr-p-portable-sf6-recovery-device.pdf",
+    "keySpecifications": [
+      [
+        "Up to 15 kg/h",
+        "SF6 Recovery Rate"
+      ],
+      [
+        "4 m³/h",
+        "Oil-Free Compressor"
+      ],
+      [
+        "17 m³/h (≤10 Pa)",
+        "Vacuum Pump Capacity"
+      ],
+      [
+        "≤1 µm",
+        "Particle Filtration"
+      ]
+    ],
+    "specifications": [
+      [
+        "0–15 kg/h",
+        "Recovery rate"
+      ],
+      [
+        "4 m³/h, ≤3 MPa",
+        "Oil-free compressor for SF6 recovery"
+      ],
+      [
+        "17 m³/h, final vacuum ≤10 Pa",
+        "Vacuum pump for air evacuation"
+      ],
+      [
+        "≤3 MPa",
+        "Outlet pressure"
+      ],
+      [
+        "Manual control",
+        "Mode of operation"
+      ],
+      [
+        "3 phases, 5 cores, AC 380 V ± 10%, 50 Hz",
+        "Power supply"
+      ],
+      [
+        "1050 × 550 × 630 mm",
+        "Dimension (L × W × H)"
+      ],
+      [
+        "100 kg",
+        "Weight"
+      ],
+      [
+        "Digital display vacuum gauge",
+        "Vacuum monitoring"
+      ],
+      [
+        "Molecular sieve for drying and filtration of SF6 gas (≤1 µm)",
+        "Filtration system"
+      ],
+      [
+        "10 m DN19 self-sealing recovery hose",
+        "Recovery hose"
+      ],
+      [
+        "5 m DN13 self-sealing refilling hose",
+        "Refilling hose"
+      ],
+      [
+        "Emergency stop button, phase-sequence indicator",
+        "Safety & protection"
+      ],
+      [
+        "Fixed and universal wheels, 10 m power cord",
+        "Mobility & accessories"
+      ]
+    ],
+    "applications": [
+      "SF6 recovery and refilling for 10–40.5 kV switchgear",
+      "Gas compartment evacuation before refilling",
+      "Gas recovery from laboratory equipment and rail or metro switchgear"
+    ],
+    "features": [
+      "Oil-free, air-cooled recovery compressor",
+      "Two-stage vacuum pump with oil backflow protection",
+      "Digital vacuum gauge and separate inlet and outlet pressure gauges",
+      "Self-sealing quick couplings and an inlet pressure regulator",
+      "Filtration for moisture, decomposition products and particles"
+    ],
+    "overview": [
+      "The LR-P is designed for maintenance on low-pressure SF6 equipment. Its oil-free compressor transfers gas from the switchgear compartment into an external cylinder. The operator follows the transfer on the inlet and outlet pressure gauges. A pressure switch and a check valve are fitted at the compressor outlet.",
+      "Before refilling, a separate two-stage pump evacuates air from the compartment. The digital vacuum gauge shows the pressure as it falls, and an anti-backflow valve helps keep pump oil out of the equipment. The LR-P can then refill the compartment from an external cylinder.",
+      "The unit has manual controls and a wheeled base. The product sheet lists an emergency stop, a phase-sequence indicator and a 10 m power cord. It also lists exhaust treatment at the vacuum-pump outlet."
+    ],
+    "faq": [
+      [
+        "Q1. Where does the recovered SF6 go?",
+        "The unit transfers it into an external gas cylinder. The same unit can also transfer SF6 from a cylinder back into electrical equipment for refilling."
+      ],
+      [
+        "Q2. How does the operator monitor recovery and evacuation?",
+        "The inlet and outlet gauges display pressure during recovery. The digital vacuum gauge tracks pressure as the vacuum pump evacuates air from the equipment."
+      ],
+      [
+        "Q3. Can the filtration specification determine whether recovered gas is suitable for reuse?",
+        "The filtration specification describes what the unit removes. A gas quality assessment is needed to determine whether a recovered batch is suitable for reuse."
+      ]
     ]
   }
 ]

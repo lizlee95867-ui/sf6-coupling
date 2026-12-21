@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import productData from "@/data/product-singles.json";
 import { siteConfig } from "@/site.config";
+import { JsonLd } from "@/components/seo/json-ld";
+import { buildProductGraph } from "@/lib/structured-data";
 import type { ProductSingle } from "../product-single-types";
 import ProductSingleContent from "./product-single-content";
 
@@ -30,5 +32,20 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const product = products.find((item) => item.slug === slug);
   if (!product) notFound();
   const related = products.filter((item) => item.slug !== product.slug && item.category === product.category).slice(0, 3);
-  return <ProductSingleContent product={product} related={related.length ? related : products.filter((item) => item.slug !== product.slug).slice(0, 3)} />;
+  return (
+    <>
+      <JsonLd
+        id={`product-schema-${product.slug}`}
+        data={buildProductGraph(product)}
+      />
+      <ProductSingleContent
+        product={product}
+        related={
+          related.length
+            ? related
+            : products.filter((item) => item.slug !== product.slug).slice(0, 3)
+        }
+      />
+    </>
+  );
 }

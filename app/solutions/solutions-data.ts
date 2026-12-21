@@ -45,6 +45,18 @@ export const solutionGroups: SolutionNavGroup[] = [
           "Intelligent fixed-position cylinder storage with identification labels, magnetic retrieval and centralized control",
         href: "/solutions/sf6-cylinder-storage",
       },
+      {
+        title: "Hydropower Substations",
+        subtitle:
+          "Practical SF6 monitoring, leak detection, analysis and gas handling for hydropower plants and humid underground switchyards",
+        href: "/solutions/hydropower-substations",
+      },
+      {
+        title: "Specialized Applications",
+        subtitle:
+          "SF6 gas handling, monitoring and quality strategies beyond power T&D—semiconductor, magnesium, accelerators, acoustic glass, ophthalmology & labs",
+        href: "/solutions/specialized-applications",
+      },
     ],
   },
   {

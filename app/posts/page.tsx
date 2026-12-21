@@ -25,6 +25,13 @@ import { Breadcrumb, BreadcrumbList, BreadcrumbItem, BreadcrumbLink, BreadcrumbP
 
 import type { Metadata } from "next";
 import { siteConfig } from "@/site.config";
+import { JsonLd } from "@/components/seo/json-ld";
+import {
+  SITE_WEBSITE_ID,
+  absoluteUrl,
+  buildBreadcrumbList,
+} from "@/lib/structured-data";
+import { decodeHtmlEntities, stripHtmlToText } from "@/lib/post-helpers";
 
 const postsTitle = "SF6 Gas News & Insights";
 const postsDescription =
@@ -145,6 +152,36 @@ export default async function Page({
 
   return (
     <Section>
+      <JsonLd
+        id="posts-collection-schema"
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": `${siteConfig.site_domain}/posts#webpage`,
+              name: postsTitle,
+              description: postsDescription,
+              url: `${siteConfig.site_domain}/posts`,
+              isPartOf: { "@id": SITE_WEBSITE_ID },
+              mainEntity: {
+                "@type": "ItemList",
+                numberOfItems: posts.length,
+                itemListElement: posts.map((post, index) => ({
+                  "@type": "ListItem",
+                  position: index + 1,
+                  name: decodeHtmlEntities(stripHtmlToText(post.title.rendered)),
+                  url: absoluteUrl(`/posts/${post.slug}`),
+                })),
+              },
+            },
+            buildBreadcrumbList([
+              { name: "Home", path: "/" },
+              { name: "Knowledge", path: "/posts" },
+            ]),
+          ],
+        }}
+      />
       <Container>
         <div className="space-y-8">
           <Breadcrumb>

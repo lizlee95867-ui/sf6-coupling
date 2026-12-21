@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
@@ -17,6 +17,8 @@ export const PRODUCT_CATEGORY_ORDER = [
   "SF6 Analysis",
   "SF6 Treatment",
   "SF6 Leakage & Monitoring",
+  "SF6 Vacuuming",
+  "SF6 Filling",
   "Kitting & Valves",
 ] as const;
 
@@ -106,9 +108,20 @@ function ProductCard({
           ))}
         </div>
         <div className="mt-5 flex items-center justify-between gap-3">
-          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500">
-            <Download size={14} /> Specifications
-          </span>
+          {product.cataloguePdf ? (
+            <a
+              href={product.cataloguePdf}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#003a79] transition hover:text-[#00a6df] hover:underline"
+            >
+              <Download size={14} /> Catalogue
+            </a>
+          ) : (
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500">
+              <Download size={14} /> Specifications
+            </span>
+          )}
           <Link
             href={href}
             className="inline-flex items-center gap-2 rounded-full bg-[#003a79] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#002554]"
@@ -121,6 +134,11 @@ function ProductCard({
   );
 }
 
+const CATEGORY_LANDING_ROUTES: Partial<Record<string, string>> = {
+  "sf6-recovery": "/products/sf6-recovery",
+  "sf6-treatment": "/products/sf6-treatment",
+};
+
 export function ProductCatalog() {
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -132,7 +150,19 @@ export function ProductCatalog() {
     : "all";
   const [listView, setListView] = useState(false);
 
+  useEffect(() => {
+    const landingRoute = CATEGORY_LANDING_ROUTES[categoryParam];
+    if (landingRoute && !searchQuery) {
+      router.replace(landingRoute);
+    }
+  }, [categoryParam, searchQuery, router]);
+
   const selectCategory = (nextId: string) => {
+    const landingRoute = CATEGORY_LANDING_ROUTES[nextId];
+    if (landingRoute && !searchQuery) {
+      router.push(landingRoute);
+      return;
+    }
     const params = new URLSearchParams(searchParams.toString());
     if (nextId === "all") {
       params.delete("category");
@@ -309,16 +339,32 @@ export function ProductCatalog() {
             </div>
           ) : (
             <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center">
-              <p className="text-base font-bold text-[#0b1b3d]">No matching products found</p>
-              <p className="mt-2 text-sm text-slate-500">
-                Try another keyword or browse all SF6 products.
+              <p className="text-base font-bold text-[#0b1b3d]">
+                {searchQuery
+                  ? "No matching products found"
+                  : `${active.label} products coming soon`}
               </p>
-              <Link
-                href="/products"
-                className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#003a79] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#002554]"
-              >
-                View All Products <ArrowRight size={14} />
-              </Link>
+              <p className="mt-2 text-sm text-slate-500">
+                {searchQuery
+                  ? "Try another keyword or browse all SF6 products."
+                  : "Contact our engineering team for custom specifications or browse all available SF6 equipment."}
+              </p>
+              <div className="mt-5 flex flex-wrap justify-center gap-3">
+                <Link
+                  href="/products"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#003a79] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#002554]"
+                >
+                  View All Products <ArrowRight size={14} />
+                </Link>
+                {!searchQuery && (
+                  <Link
+                    href="/contact"
+                    className="inline-flex items-center gap-2 rounded-full border border-[#003a79] px-5 py-2.5 text-xs font-bold text-[#003a79] hover:bg-sky-50"
+                  >
+                    Contact Us
+                  </Link>
+                )}
+              </div>
             </div>
           )}
         </section>

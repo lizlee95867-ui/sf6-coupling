@@ -149,3 +149,43 @@
         font-family: "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
     }
 }
+
+/* Responsive WordPress article body media & captions */
+.article-prose figure,
+.article-prose .wp-caption,
+.article-prose .wp-block-image,
+.article-prose .wp-block-gallery {
+    max-width: 100% !important;
+    width: auto !important;
+    margin-inline: auto;
+}
+
+.article-prose img,
+.article-prose picture {
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+.article-prose figure img,
+.article-prose .wp-caption img,
+.article-prose .wp-block-image img {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin-inline: auto;
+}
+
+.article-prose figcaption,
+.article-prose .wp-caption-text {
+    margin-top: 0.625rem;
+    text-align: center;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    color: #64748b;
+}
+
+.article-prose iframe,
+.article-prose video {
+    max-width: 100%;
+}

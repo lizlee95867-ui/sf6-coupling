@@ -1,11 +1,17 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import type { Metadata } from "next";
 import { ArrowRight, ChevronRight, Layers, ShieldCheck } from "lucide-react";
 import { siteConfig } from "@/site.config";
+import { JsonLd } from "@/components/seo/json-ld";
+import {
+  SITE_WEBSITE_ID,
+  absoluteUrl,
+  buildBreadcrumbList,
+} from "@/lib/structured-data";
 import { solutionGroups } from "./solutions-data";
 import { byNeedSolutions } from "./by-need-data";
+import { specializedBanner } from "./specialized-applications/data";
 
 export const metadata: Metadata = {
   title: "SF6 Gas Solutions | Applications & By Customer",
@@ -33,25 +39,45 @@ export default function SolutionsPage() {
 
   return (
     <main className="bg-white text-slate-800">
-      <Script id="solutions-schema" type="application/ld+json">
-        {JSON.stringify({
+      <JsonLd
+        id="solutions-schema"
+        data={{
           "@context": "https://schema.org",
-          "@type": "CollectionPage",
-          name: "SF6 Gas Solutions",
-          description:
-            "Application-specific SF6 gas monitoring, leak detection, analysis, and closed-loop handling solutions.",
-          url: `${siteConfig.site_domain}/solutions`,
-          mainEntity: {
-            "@type": "ItemList",
-            itemListElement: byNeedSolutions.map((item, index) => ({
-              "@type": "ListItem",
-              position: index + 1,
-              name: item.heroTitle,
-              url: `${siteConfig.site_domain}/solutions/${item.slug}`,
-            })),
-          },
-        })}
-      </Script>
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": `${siteConfig.site_domain}/solutions#webpage`,
+              name: "SF6 Gas Solutions",
+              description:
+                "Application-specific SF6 gas monitoring, leak detection, analysis, and closed-loop handling solutions.",
+              url: `${siteConfig.site_domain}/solutions`,
+              isPartOf: { "@id": SITE_WEBSITE_ID },
+              mainEntity: {
+                "@type": "ItemList",
+                numberOfItems: byNeedSolutions.length + 1,
+                itemListElement: [
+                  ...byNeedSolutions.map((item, index) => ({
+                    "@type": "ListItem",
+                    position: index + 1,
+                    name: item.heroTitle,
+                    url: absoluteUrl(`/solutions/${item.slug}`),
+                  })),
+                  {
+                    "@type": "ListItem",
+                    position: byNeedSolutions.length + 1,
+                    name: specializedBanner.title,
+                    url: absoluteUrl("/solutions/specialized-applications"),
+                  },
+                ],
+              },
+            },
+            buildBreadcrumbList([
+              { name: "Home", path: "/" },
+              { name: "Solutions", path: "/solutions" },
+            ]),
+          ],
+        }}
+      />
 
       {/* Hero */}
       <section className="relative overflow-hidden bg-[#031b3b] text-white">
@@ -88,6 +114,13 @@ export default function SolutionsPage() {
                 <ArrowRight size={14} />
               </Link>
             ))}
+            <Link
+              href="/solutions/specialized-applications"
+              className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 py-2.5 text-xs font-bold text-white backdrop-blur-sm transition hover:border-cyan-300 hover:bg-cyan-400 hover:text-[#031b3b]"
+            >
+              {specializedBanner.navTitle}
+              <ArrowRight size={14} />
+            </Link>
           </div>
         </div>
       </section>
@@ -139,6 +172,39 @@ export default function SolutionsPage() {
                 </div>
               </Link>
             ))}
+
+            {/* Specialized Applications Card (completes clean 2x3 Applications grid) */}
+            <Link
+              href="/solutions/specialized-applications"
+              className="group overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:border-[#003a79]/40 hover:shadow-lg"
+            >
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#061c3f]">
+                <Image
+                  src={specializedBanner.image}
+                  alt={specializedBanner.imageAlt}
+                  data-image-name={specializedBanner.title}
+                  width={specializedBanner.imageWidth}
+                  height={specializedBanner.imageHeight}
+                  sizes="(min-width: 1024px) 48vw, 100vw"
+                  className="h-full w-full object-cover object-right transition duration-500 group-hover:scale-105"
+                />
+                <span className="absolute left-4 top-4 rounded-full bg-[#071b3d]/85 px-3.5 py-1 text-xs font-bold text-cyan-300 backdrop-blur-sm">
+                  {specializedBanner.navTitle}
+                </span>
+              </div>
+              <div className="p-6 sm:p-8">
+                <h3 className="text-2xl font-black text-[#071b3d] group-hover:text-[#003a79]">
+                  {specializedBanner.title}
+                </h3>
+                <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
+                  {specializedBanner.description}
+                </p>
+                <span className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#003a79] group-hover:text-[#00a6df]">
+                  Explore {specializedBanner.navTitle}
+                  <ArrowRight size={16} />
+                </span>
+              </div>
+            </Link>
           </div>
         </div>
       </section>

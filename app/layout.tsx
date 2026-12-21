@@ -5,6 +5,8 @@ import { Nav } from "@/components/layout/nav";
 import { Footer } from "@/components/layout/footer";
 import { ResizeObserverErrorHandler } from "@/components/utils/resize-observer-error-handler";
 import { ImageHoverTitle } from "@/components/utils/image-hover-title";
+import { JsonLd } from "@/components/seo/json-ld";
+import { buildGlobalGraph } from "@/lib/structured-data";
 
 import { siteConfig } from "@/site.config";
 
@@ -59,6 +61,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <JsonLd id="global-site-schema" data={buildGlobalGraph()} />
         <script
           dangerouslySetInnerHTML={{
             __html: `(function(){if(typeof window==="undefined"||window.__roGuardInstalled)return;window.__roGuardInstalled=true;var isRO=function(m){return typeof m==="string"&&(m.indexOf("ResizeObserver loop")!==-1);};window.addEventListener("error",function(e){var msg=(e&&e.message)||(e&&e.error&&e.error.message)||"";if(isRO(msg)){e.stopImmediatePropagation();e.preventDefault();}},true);window.addEventListener("unhandledrejection",function(e){var r=e&&e.reason;var msg=typeof r==="string"?r:(r&&r.message)||"";if(isRO(msg)){e.stopImmediatePropagation();e.preventDefault();}},true);var RO=window.ResizeObserver;if(RO&&!RO.__patched){var PatchedRO=function(cb){return new RO(function(entries,obs){window.requestAnimationFrame(function(){cb(entries,obs);});});};PatchedRO.prototype=RO.prototype;PatchedRO.__patched=true;window.ResizeObserver=PatchedRO;}})();`,

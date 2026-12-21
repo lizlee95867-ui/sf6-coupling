@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import { AboutContent } from "./about-content";
 import { siteConfig } from "@/site.config";
+import { JsonLd } from "@/components/seo/json-ld";
+import { SITE_ORG_ID, buildBreadcrumbList } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: `About ${siteConfig.brand.legalName} | SF6 Equipment Manufacturer`,
@@ -16,23 +17,25 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return <main className="bg-white">
-    <Script id="about-schema" type="application/ld+json">{JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "AboutPage",
-      name: `About ${siteConfig.brand.legalName}`,
-      url: `${siteConfig.site_domain}/about`,
-      mainEntity: {
-        "@type": "Organization",
-        name: siteConfig.brand.legalName,
-        url: siteConfig.site_domain,
-        logo: siteConfig.brand.logoUrl,
-        foundingDate: "1997",
-        numberOfEmployees: { "@type": "QuantitativeValue", minValue: 700 },
-        areaServed: "Worldwide",
-        email: siteConfig.contact.email,
-        telephone: siteConfig.contact.phone,
-      },
-    })}</Script>
+    <JsonLd
+      id="about-schema"
+      data={{
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "AboutPage",
+            "@id": `${siteConfig.site_domain}/about#webpage`,
+            name: `About ${siteConfig.brand.legalName}`,
+            url: `${siteConfig.site_domain}/about`,
+            mainEntity: { "@id": SITE_ORG_ID },
+          },
+          buildBreadcrumbList([
+            { name: "Home", path: "/" },
+            { name: "Company", path: "/about" },
+          ]),
+        ],
+      }}
+    />
     <AboutContent />
   </main>;
 }

@@ -20,6 +20,8 @@ const columns = [
       ["Offshore Substations", "/solutions/offshore-substations"],
       ["Cold-Climate Substations", "/solutions/cold-climate-substations"],
       ["SF6 Cylinder Storage", "/solutions/sf6-cylinder-storage"],
+      ["Hydropower Substations", "/solutions/hydropower-substations"],
+      ["Specialized Applications", "/solutions/specialized-applications"],
     ],
   },
   {

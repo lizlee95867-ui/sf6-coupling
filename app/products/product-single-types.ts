@@ -8,10 +8,11 @@ export type ProductSingle = {
   description: string;
   images: string[];
   imageLabels?: string[];
-  keySpecifications: [string, string][];
-  specifications: [string, string][];
+  cataloguePdf?: string;
+  keySpecifications: string[][];
+  specifications: string[][];
   applications: string[];
   features: string[];
   overview: string[];
-  faq: [string, string][];
+  faq: string[][];
 };

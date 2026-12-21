@@ -1,9 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import type { Metadata } from "next";
 import { ArrowRight, ChevronRight, Headphones, Mail, Phone } from "lucide-react";
 import { siteConfig } from "@/site.config";
+import { JsonLd } from "@/components/seo/json-ld";
+import { SITE_ORG_ID, buildBreadcrumbList } from "@/lib/structured-data";
 import { fieldExperiencePhotos } from "@/data/field-experience";
 
 export const metadata: Metadata = {
@@ -41,7 +42,27 @@ const process = [
 
 export default function SupportServicePage() {
   return <main className="bg-white text-slate-800">
-    <Script id="service-schema" type="application/ld+json">{JSON.stringify({ "@context": "https://schema.org", "@type": "Service", name: "SF6 Gas Services & Technical Support", provider: { "@type": "Organization", name: siteConfig.brand.legalName, url: siteConfig.site_domain }, areaServed: "Worldwide", serviceType: capabilities.map((item) => item.title), url: `${siteConfig.site_domain}/support-service` })}</Script>
+    <JsonLd
+      id="service-schema"
+      data={{
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Service",
+            "@id": `${siteConfig.site_domain}/support-service#service`,
+            name: "SF6 Gas Services & Technical Support",
+            provider: { "@id": SITE_ORG_ID },
+            areaServed: "Worldwide",
+            serviceType: capabilities.map((item) => item.title),
+            url: `${siteConfig.site_domain}/support-service`,
+          },
+          buildBreadcrumbList([
+            { name: "Home", path: "/" },
+            { name: "Support & Service", path: "/support-service" },
+          ]),
+        ],
+      }}
+    />
 
     <section className="relative overflow-hidden bg-[#031b3b] text-white">
       <Image src={fieldExperiencePhotos[0].src} alt={fieldExperiencePhotos[0].alt} data-image-name={fieldExperiencePhotos[0].title} width={1000} height={750} loading="eager" preload sizes="100vw" className="absolute inset-0 h-full w-full object-cover opacity-35" />

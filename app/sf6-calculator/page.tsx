@@ -1,10 +1,11 @@
 import Link from "next/link";
-import Script from "next/script";
 import type { Metadata } from "next";
 import { ArrowRight, Calculator, CheckCircle } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/site.config";
+import { JsonLd } from "@/components/seo/json-ld";
+import { SITE_ORG_ID, buildBreadcrumbList } from "@/lib/structured-data";
 import { Sf6CalculatorClient } from "./sf6-calculator-client";
 
 export const metadata: Metadata = {
@@ -47,22 +48,34 @@ export const metadata: Metadata = {
 export default function Sf6CalculatorPage() {
   return (
     <div className="min-h-screen">
-      <Script id="sf6-calculator-schema" type="application/ld+json">
-        {JSON.stringify({
+      <JsonLd
+        id="sf6-calculator-schema"
+        data={{
           "@context": "https://schema.org",
-          "@type": "SoftwareApplication",
-          "name": "SF6 Calculator",
-          "applicationCategory": "EngineeringApplication",
-          "operatingSystem": "Web",
-          "url": `${siteConfig.site_domain}/sf6-calculator`,
-          "description": "Engineering guide calculator for SF6 recovery, vacuum pump-down, density, humidity, leak rate and unit conversion.",
-          "publisher": {
-            "@type": "Organization",
-            "name": siteConfig.brand.legalName,
-            "url": siteConfig.site_domain,
-          },
-        })}
-      </Script>
+          "@graph": [
+            {
+              "@type": "SoftwareApplication",
+              "@id": `${siteConfig.site_domain}/sf6-calculator#app`,
+              name: "SF6 Calculator",
+              applicationCategory: "EngineeringApplication",
+              operatingSystem: "Web",
+              url: `${siteConfig.site_domain}/sf6-calculator`,
+              description:
+                "Engineering guide calculator for SF6 recovery, vacuum pump-down, density, humidity, leak rate and unit conversion.",
+              offers: {
+                "@type": "Offer",
+                price: "0",
+                priceCurrency: "USD",
+              },
+              publisher: { "@id": SITE_ORG_ID },
+            },
+            buildBreadcrumbList([
+              { name: "Home", path: "/" },
+              { name: "SF6 Calculator", path: "/sf6-calculator" },
+            ]),
+          ],
+        }}
+      />
 
       <section className="bg-gradient-to-r from-blue-900 to-blue-700 py-16 text-white sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
