@@ -12,16 +12,13 @@ import {
 } from "@/lib/post-helpers";
 import { JsonLd } from "@/components/seo/json-ld";
 import { buildArticleGraph } from "@/lib/structured-data";
-import productData from "@/data/product-singles.json";
-import type { ProductSingle } from "@/app/products/product-single-types";
+import { catalogProducts } from "@/lib/catalog";
 import {
   PostArticleLayout,
   type RelatedPostCard,
 } from "./post-article-layout";
 
 export const dynamic = "force-dynamic";
-
-const allProducts = productData as ProductSingle[];
 
 export async function generateMetadata({
   params,
@@ -79,8 +76,8 @@ export default async function Page({
   );
   const quickReading = extractQuickReading(post, headings, readingMinutes);
 
-  // Match top 3 relevant SF6 products for this specific article
-  const relatedProducts = matchRelatedProducts(post, allProducts, 3);
+  // Match top 3 relevant SF6 Couplings products for this specific article
+  const relatedProducts = matchRelatedProducts(post, catalogProducts, 3);
 
   // Fetch related WordPress articles (same category first, then recent fallback)
   const [sameCatRes, recentRes] = await Promise.all([

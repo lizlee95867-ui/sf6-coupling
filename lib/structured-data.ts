@@ -1,5 +1,6 @@
 import { siteConfig } from "@/site.config";
-import type { ProductSingle } from "@/app/products/product-single-types";
+import type { CatalogProduct } from "@/lib/catalog";
+import { getCategoryLabel } from "@/lib/catalog";
 
 export const SITE_ORG_ID = `${siteConfig.site_domain}/#organization`;
 export const SITE_WEBSITE_ID = `${siteConfig.site_domain}/#website`;
@@ -40,11 +41,8 @@ export function buildGlobalGraph() {
         logo: {
           "@type": "ImageObject",
           url: siteConfig.brand.logoUrl,
-          width: 228,
-          height: 180,
         },
         description: siteConfig.footer.summary,
-        foundingDate: "1997",
         email: siteConfig.contact.email,
         telephone: siteConfig.contact.phone,
         areaServed: "Worldwide",
@@ -79,7 +77,7 @@ export function buildGlobalGraph() {
           "@type": "SearchAction",
           target: {
             "@type": "EntryPoint",
-            urlTemplate: `${siteConfig.site_domain}/products?search={search_term_string}`,
+            urlTemplate: `${siteConfig.site_domain}/catalog?q={search_term_string}`,
           },
           "query-input": "required name=search_term_string",
         },
@@ -88,46 +86,30 @@ export function buildGlobalGraph() {
   };
 }
 
-export function getCategoryPath(category: string): string {
-  if (category === "SF6 Recovery") return "/products/sf6-recovery";
-  if (category === "SF6 Treatment") return "/products/sf6-treatment";
-  const slug = category
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "");
-  return `/products?category=${slug}`;
-}
-
-export function buildProductGraph(product: ProductSingle) {
+export function buildProductGraph(product: CatalogProduct) {
   const url = absoluteUrl(`/products/${product.slug}`);
-  const categoryPath = getCategoryPath(product.category);
-
-  const additionalProperty = product.specifications
-    .filter((pair) => pair.length >= 2 && pair[0] && pair[1])
-    .map(([value, name]) => ({
-      "@type": "PropertyValue",
-      name,
-      value,
-    }));
+  const categoryLabel = getCategoryLabel(product.category);
+  const images = Array.from(
+    new Set([product.primaryImage, ...product.galleryImages].filter(Boolean))
+  ).map((img) => absoluteUrl(img));
 
   const graph: Record<string, unknown>[] = [
     {
       "@type": "Product",
       "@id": `${url}#product`,
-      name: `${product.model} ${product.name}`,
-      model: product.model,
-      sku: product.model,
-      mpn: product.model,
-      category: product.category,
+      name: `${product.modelNo} ${product.name}`,
+      model: product.modelNo,
+      sku: product.modelNo,
+      mpn: product.modelNo,
+      category: categoryLabel,
       description: product.description,
-      image: product.images.map((img) => absoluteUrl(img)),
+      image: images,
       url,
       brand: {
         "@type": "Brand",
         name: siteConfig.site_name,
       },
       manufacturer: { "@id": SITE_ORG_ID },
-      ...(additionalProperty.length > 0 ? { additionalProperty } : {}),
       offers: {
         "@type": "Offer",
         url,
@@ -139,26 +121,11 @@ export function buildProductGraph(product: ProductSingle) {
     },
     buildBreadcrumbList([
       { name: "Home", path: "/" },
-      { name: "Products", path: "/products" },
-      { name: product.category, path: categoryPath },
-      { name: `${product.model} ${product.name}`, path: `/products/${product.slug}` },
+      { name: "Catalog", path: "/catalog" },
+      { name: categoryLabel, path: `/catalog?category=${product.category}` },
+      { name: `${product.modelNo} ${product.name}`, path: `/products/${product.slug}` },
     ]),
   ];
-
-  if (product.faq && product.faq.length > 0) {
-    graph.push({
-      "@type": "FAQPage",
-      "@id": `${url}#faq`,
-      mainEntity: product.faq.map(([question, answer]) => ({
-        "@type": "Question",
-        name: question,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: answer,
-        },
-      })),
-    });
-  }
 
   return {
     "@context": "https://schema.org",
@@ -181,15 +148,9 @@ export function buildArticleGraph(params: {
   const url = absoluteUrl(`/posts/${params.slug}`);
   const breadcrumbs: BreadcrumbEntry[] = [
     { name: "Home", path: "/" },
-    { name: "Knowledge", path: "/posts" },
+    { name: "Know-How", path: "/know-how" },
+    { name: params.title, path: `/posts/${params.slug}` },
   ];
-  if (params.category) {
-    breadcrumbs.push({
-      name: params.category.name,
-      path: `/posts?category=${params.category.id}`,
-    });
-  }
-  breadcrumbs.push({ name: params.title, path: `/posts/${params.slug}` });
 
   return {
     "@context": "https://schema.org",

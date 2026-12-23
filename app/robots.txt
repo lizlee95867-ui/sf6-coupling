@@ -2,12 +2,9 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://sf6solution.com/sitemap.xml
+Sitemap: https://sf6couplings.com/sitemap.xml
 
 # Disallow specific paths
-Disallow: /admin/
 Disallow: /api/
 Disallow: /_next/
 Disallow: /__nextjs_placeholder__/
-Disallow: /next.svg
-Disallow: /vercel.svg

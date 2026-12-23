@@ -20,7 +20,7 @@ const imageHostnames = Array.from(
 );
 
 const nextConfig: NextConfig = {
-  distDir: ".next-local",
+  distDir: process.env.NEXT_DIST_DIR || ".next",
   output: "standalone",
   images: {
     remotePatterns: imageHostnames.map((hostname) => ({

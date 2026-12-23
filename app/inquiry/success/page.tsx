@@ -73,19 +73,19 @@ export default async function InquirySuccessPage({
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             {productSlug ? (
-              <Button asChild className="bg-blue-800 text-white hover:bg-blue-700">
+              <Button asChild className="bg-[#006837] text-white hover:bg-[#00522b]">
                 <Link href={`/products/${productSlug}`}>Back to {product ?? "Product"}</Link>
               </Button>
             ) : (
-              <Button asChild className="bg-blue-800 text-white hover:bg-blue-700">
-                <Link href="/products">Back to Products</Link>
+              <Button asChild className="bg-[#006837] text-white hover:bg-[#00522b]">
+                <Link href="/catalog">Back to Catalog</Link>
               </Button>
             )}
             <Button asChild variant="outline">
-              <Link href="/products">Continue Browsing</Link>
+              <Link href="/catalog">Continue Browsing</Link>
             </Button>
             <Button asChild variant="outline">
-              <Link href="/contact">Open Contact Page</Link>
+              <Link href="/match-by-photo">Match by Photo</Link>
             </Button>
           </div>
         </div>

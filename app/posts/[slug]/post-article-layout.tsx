@@ -19,7 +19,7 @@ import {
   User,
 } from "lucide-react";
 import { siteConfig } from "@/site.config";
-import type { ProductSingle } from "@/app/products/product-single-types";
+import type { CatalogProduct } from "@/lib/catalog";
 import type { ArticleHeading, QuickReadingData } from "@/lib/post-helpers";
 
 export type RelatedPostCard = {
@@ -42,7 +42,7 @@ type PostArticleLayoutProps = {
   processedHtml: string;
   headings: ArticleHeading[];
   quickReading: QuickReadingData;
-  relatedProducts: ProductSingle[];
+  relatedProducts: CatalogProduct[];
   relatedPosts: RelatedPostCard[];
 };
 
@@ -118,26 +118,21 @@ export function PostArticleLayout({
         className="border-b border-slate-200 bg-white"
       >
         <div className="mx-auto flex max-w-[1600px] items-center gap-2 overflow-x-auto whitespace-nowrap px-5 py-3 text-xs text-slate-600 sm:px-8 lg:px-10">
-          <Link href="/" className="hover:text-[#003a79]">
+          <Link href="/" className="hover:text-[#006837]">
             Home
           </Link>
           <span>/</span>
-          <Link href="/posts" className="hover:text-[#003a79]">
-            Knowledge
+          <Link href="/know-how" className="hover:text-[#006837]">
+            Know-How
           </Link>
           {category && (
             <>
               <span>/</span>
-              <Link
-                href={`/posts?category=${category.id}`}
-                className="hover:text-[#003a79]"
-              >
-                {category.name}
-              </Link>
+              <span>{category.name}</span>
             </>
           )}
           <span>/</span>
-          <span className="truncate font-semibold text-[#003a79]">{title}</span>
+          <span className="truncate font-semibold text-[#006837]">{title}</span>
         </div>
       </nav>
 
@@ -148,25 +143,19 @@ export function PostArticleLayout({
           <div className="max-w-4xl">
             <div className="flex flex-wrap items-center gap-2.5 text-xs font-bold">
               {category && (
-                <Link
-                  href={`/posts?category=${category.id}`}
-                  className="rounded-full bg-sky-50 px-3 py-1 text-[#003a79] transition hover:bg-sky-100"
-                >
+                <span className="rounded-full bg-[#eef6f1] px-3 py-1 text-[#006837]">
                   {category.name}
-                </Link>
+                </span>
               )}
               <span className="inline-flex items-center gap-1.5 text-slate-500">
-                <Calendar size={13} className="text-[#00a6df]" />
+                <Calendar size={13} className="text-[#006837]" />
                 {dateFormatted}
               </span>
               {author?.name && (
-                <Link
-                  href={`/posts?author=${author.id}`}
-                  className="inline-flex items-center gap-1.5 text-slate-500 hover:text-[#003a79]"
-                >
-                  <User size={13} className="text-[#00a6df]" />
+                <span className="inline-flex items-center gap-1.5 text-slate-500">
+                  <User size={13} className="text-[#006837]" />
                   {author.name}
-                </Link>
+                </span>
               )}
               <span className="inline-flex items-center gap-1.5 text-slate-500">
                 <Clock size={13} className="text-[#00a6df]" />
@@ -372,11 +361,11 @@ export function PostArticleLayout({
 
               <div className="border-t border-slate-100 bg-slate-50/70 px-5 py-3">
                 <Link
-                  href="/posts"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#003a79] hover:text-[#00a6df]"
+                  href="/know-how"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#006837] hover:underline"
                 >
                   <ArrowLeft size={13} />
-                  All Knowledge Articles
+                  All Know-How Articles
                 </Link>
               </div>
             </div>
@@ -396,21 +385,20 @@ export function PostArticleLayout({
             <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-6">
               <div className="flex flex-wrap items-center gap-2">
                 {tags.map((tag) => (
-                  <Link
+                  <span
                     key={tag.id}
-                    href={`/posts?tag=${tag.id}`}
-                    className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-600 transition hover:border-[#003a79] hover:text-[#003a79]"
+                    className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-600"
                   >
                     #{tag.name}
-                  </Link>
+                  </span>
                 ))}
               </div>
               <Link
-                href="/posts"
-                className="inline-flex items-center gap-2 text-sm font-bold text-[#003a79] hover:text-[#00a6df]"
+                href="/know-how"
+                className="inline-flex items-center gap-2 text-sm font-bold text-[#006837] hover:underline"
               >
                 <ArrowLeft size={15} />
-                Back to SF6 Knowledge
+                Back to Know-How
               </Link>
             </div>
           </article>
@@ -429,8 +417,8 @@ export function PostArticleLayout({
                     Related Products
                   </h2>
                   <Link
-                    href="/products"
-                    className="text-[11px] font-bold text-[#003a79] hover:text-[#00a6df]"
+                    href="/catalog"
+                    className="text-[11px] font-bold text-[#006837] hover:underline"
                   >
                     All →
                   </Link>
@@ -441,12 +429,12 @@ export function PostArticleLayout({
                     <Link
                       key={product.slug}
                       href={`/products/${product.slug}`}
-                      className="group flex items-center gap-3 rounded-xl border border-slate-100 bg-slate-50/70 p-2.5 transition hover:border-sky-300 hover:bg-sky-50/50"
+                      className="group flex items-center gap-3 rounded-xl border border-slate-100 bg-slate-50/70 p-2.5 transition hover:border-[#006837]/40 hover:bg-[#eef6f1]/50"
                     >
                       <div className="h-14 w-16 shrink-0 overflow-hidden rounded-lg border border-slate-200 bg-white p-1">
                         <Image
-                          src={product.images[0]}
-                          alt={`${product.model} ${product.name}`}
+                          src={product.primaryImage}
+                          alt={`${product.modelNo} ${product.name}`}
                           width={128}
                           height={112}
                           sizes="64px"
@@ -454,16 +442,16 @@ export function PostArticleLayout({
                         />
                       </div>
                       <div className="min-w-0 flex-1">
-                        <p className="text-[11px] font-extrabold text-[#00a6df]">
-                          {product.model}
+                        <p className="font-mono text-[11px] font-extrabold text-[#006837]">
+                          {product.modelNo}
                         </p>
-                        <p className="mt-0.5 line-clamp-2 text-xs font-bold leading-4 text-[#071b3d] group-hover:text-[#003a79]">
+                        <p className="mt-0.5 line-clamp-2 text-xs font-bold leading-4 text-[#071b3d] group-hover:text-[#006837]">
                           {product.name}
                         </p>
                       </div>
                       <ArrowRight
                         size={14}
-                        className="shrink-0 text-slate-400 transition group-hover:translate-x-0.5 group-hover:text-[#003a79]"
+                        className="shrink-0 text-slate-400 transition group-hover:translate-x-0.5 group-hover:text-[#006837]"
                       />
                     </Link>
                   ))}
@@ -479,8 +467,8 @@ export function PostArticleLayout({
                       Related Articles
                     </h2>
                     <Link
-                      href="/posts"
-                      className="text-[11px] font-bold text-[#003a79] hover:text-[#00a6df]"
+                      href="/know-how"
+                      className="text-[11px] font-bold text-[#006837] hover:underline"
                     >
                       More →
                     </Link>
@@ -564,7 +552,7 @@ export function PostArticleLayout({
                     name="success_path"
                     value="/inquiry/success"
                   />
-                  <input type="hidden" name="failure_path" value="/contact" />
+                  <input type="hidden" name="failure_path" value="/match-by-photo" />
 
                   <div>
                     <label

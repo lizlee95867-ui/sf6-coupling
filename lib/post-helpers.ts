@@ -1,4 +1,4 @@
-import type { ProductSingle } from "@/app/products/product-single-types";
+import type { CatalogProduct } from "@/lib/catalog";
 import type { Post } from "@/lib/wordpress.d";
 
 export type ArticleHeading = {
@@ -154,98 +154,94 @@ export function extractQuickReading(
 }
 
 /**
- * Scores and picks the most relevant SF6 products for a given article
+ * Scores and picks the most relevant SF6 Couplings products for a given article
  * based on explicit model mentions and technical keyword relevance.
  */
 export function matchRelatedProducts(
   post: Post,
-  allProducts: ProductSingle[],
+  allProducts: CatalogProduct[],
   limit: number = 3
-): ProductSingle[] {
+): CatalogProduct[] {
   const haystack = stripHtmlToText(
     `${post.title?.rendered || ""} ${post.excerpt?.rendered || ""} ${post.content?.rendered || ""}`
   ).toLowerCase();
 
   const keywordWeights: Record<string, string[]> = {
-    "SF6 Leakage & Monitoring": [
-      "leak",
-      "leakage",
-      "room monitor",
-      "ambient",
-      "density",
-      "monitoring",
-      "ndir",
-      "sensor",
-      "underground",
-      "confined",
-      "oxygen",
+    "self-sealing-couplings": [
+      "coupling",
+      "self-sealing",
+      "dn8",
+      "dn20",
+      "dn40",
+      "dn6",
+      "dilo",
+      "quick-connect",
     ],
-    "SF6 Analysis": [
-      "analysis",
-      "analyzer",
-      "purity",
-      "moisture",
-      "dew point",
-      "decomposition",
-      "so2",
-      "h2s",
-      "pump-back",
-      "gas quality",
-    ],
-    "SF6 Recovery": [
-      "recovery",
-      "recover",
-      "handling",
-      "evacuation",
-      "service unit",
-      "service cart",
-      "offshore",
-      "gis",
+    "oem-switchgear-adapters": [
+      "adapter",
       "switchgear",
-      "substation",
+      "gis",
+      "siemens",
+      "abb",
+      "asea",
+      "westinghouse",
+      "magrini",
+      "alstom",
+      "hitachi",
     ],
-    "SF6 Treatment": [
-      "treatment",
-      "purification",
-      "rectification",
-      "regeneration",
-      "reuse",
-      "recycling",
-      "workstation",
-      "uhv",
-      "centralized",
+    "cylinder-connections": [
+      "cylinder",
+      "bottle",
+      "cga 590",
+      "din 477",
+      "w21.8",
+      "g5/8",
+      "filling",
     ],
-    "SF6 Filling": ["filling", "refilling", "weighing", "cylinder", "vacuum"],
-    "Kitting & Valves": ["coupling", "hose", "valve", "pressure reducer", "filling set"],
+    "ball-valves-plugs": [
+      "ball valve",
+      "valve",
+      "plug",
+      "blind",
+      "thread",
+      "whitworth",
+      "metric",
+    ],
+    "soldering-welding-unions": [
+      "soldering",
+      "welding",
+      "union",
+      "pipe",
+      "copper",
+      "stainless",
+      "tube",
+    ],
+    "adapter-kits": ["kit", "case", "set", "field service", "maintenance"],
   };
 
   const scored = allProducts.map((product) => {
     let score = 0;
-    const modelLower = product.model.toLowerCase();
+    const modelLower = product.modelNo.toLowerCase();
     const nameWords = product.name
       .toLowerCase()
       .split(/[^a-z0-9]+/)
       .filter((w) => w.length > 3);
 
-    // Highest weight for explicit model mentions inside the article
     if (haystack.includes(modelLower)) {
       score += 120;
     }
 
-    // Category technical keyword matching
+    if (product.dnSize && haystack.includes(product.dnSize.toLowerCase())) {
+      score += 12;
+    }
+
     const catKeywords = keywordWeights[product.category] || [];
     for (const kw of catKeywords) {
       if (haystack.includes(kw)) score += 8;
     }
 
-    // Product title word overlap
     for (const w of nameWords) {
       if (haystack.includes(w)) score += 4;
-    }
-
-    // Flagship tie-breaker for balanced recommendations
-    if (["LA913", "LL32", "LL34", "LR051", "LT300J"].includes(product.model)) {
-      score += 3;
     }
 
     return { product, score };
@@ -253,8 +249,7 @@ export function matchRelatedProducts(
 
   scored.sort((a, b) => b.score - a.score);
 
-  // Pick top products preferring distinct categories so recommendations cover the full workflow
-  const selected: ProductSingle[] = [];
+  const selected: CatalogProduct[] = [];
   const usedCategories = new Set<string>();
 
   for (const { product } of scored) {
