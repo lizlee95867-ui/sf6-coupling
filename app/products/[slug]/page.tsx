@@ -1,51 +1,46 @@
-import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import productData from "@/data/product-singles.json";
-import { siteConfig } from "@/site.config";
-import { JsonLd } from "@/components/seo/json-ld";
-import { buildProductGraph } from "@/lib/structured-data";
-import type { ProductSingle } from "../product-single-types";
-import ProductSingleContent from "./product-single-content";
+import type { Metadata } from "next";
+import { CatalogSidebar } from "@/components/catalog/catalog-sidebar";
+import { ProductDetailClient } from "@/components/catalog/product-detail-client";
+import { catalogProducts, getProductBySlug } from "@/lib/catalog";
 
-const products = productData as ProductSingle[];
+type Params = Promise<{ slug: string }>;
 
 export function generateStaticParams() {
-  return products.map((product) => ({ slug: product.slug }));
+  return catalogProducts.map((p) => ({ slug: p.slug }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: {
+  params: Params;
+}): Promise<Metadata> {
   const { slug } = await params;
-  const product = products.find((item) => item.slug === slug);
-  if (!product) return {};
-  const title = `${product.model} ${product.name}`;
-  const url = `${siteConfig.site_domain}/products/${product.slug}`;
+  const product = getProductBySlug(slug);
+  if (!product) {
+    return { title: "Part Not Found" };
+  }
   return {
-    title,
-    description: product.description,
-    alternates: { canonical: url },
-    openGraph: { title, description: product.description, url, type: "website", images: product.images[0] ? [{ url: product.images[0] }] : undefined },
+    title: `${product.modelNo} — ${product.name}`,
+    description: `${product.modelNo} (${product.dnSize}, ${product.material}, ${product.pressure}) — ${product.name}. ${product.description.slice(0, 140)}`,
   };
 }
 
-export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function ProductPage({ params }: { params: Params }) {
   const { slug } = await params;
-  const product = products.find((item) => item.slug === slug);
-  if (!product) notFound();
-  const related = products.filter((item) => item.slug !== product.slug && item.category === product.category).slice(0, 3);
+  const product = getProductBySlug(slug);
+  if (!product) {
+    notFound();
+  }
+
+  const related = catalogProducts
+    .filter((p) => p.category === product.category && p.slug !== product.slug)
+    .slice(0, 6);
+
   return (
-    <>
-      <JsonLd
-        id={`product-schema-${product.slug}`}
-        data={buildProductGraph(product)}
-      />
-      <ProductSingleContent
-        product={product}
-        related={
-          related.length
-            ? related
-            : products.filter((item) => item.slug !== product.slug).slice(0, 3)
-        }
-      />
-    </>
+    <div className="mx-auto flex min-h-[calc(100vh-110px)] max-w-[1600px] bg-white">
+      <CatalogSidebar activeCategory={product.category} activeDn={product.dnSize} />
+      <ProductDetailClient product={product} related={related} />
+    </div>
   );
 }

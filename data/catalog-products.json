@@ -1,0 +1,4333 @@
+[
+  {
+    "slug": "akdn20v3",
+    "modelNo": "AKDN20V3",
+    "name": "Adapter Kit DN20 V3",
+    "title": "SF6 Gas Handling Accessory",
+    "category": "adapter-kits",
+    "dnSize": "DN20",
+    "material": "Industrial Grade",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO Adapter Kits are designed to simplify SF6 gas handling by providing the fittings, couplings, hoses, regulators, and accessories needed to create safe, reliable, and gas-tight connections in the field. Whether performing gas filling, recovery, evacuation, testing, or routine maintenance, these kits help technicians connect to a wide variety of gas-insulated equipment while minimizing emissions and maintaining gas quality. Available in multiple configurations, DILO adapter kits support a range of connection standards and equipment types commonly found in electrical transmission and distribution applications. Many kits feature DILO's self-sealing coupling technology, which helps prevent SF6 emissions during connection and disconnection, supporting environmental compliance and best practices for gas management. Organized in durable carrying cases for easy transport and storage, DILO adapter kits provide a convenient, all-in-one solution for utility personnel, service technicians, and maintenance teams responsible for insulating gas handling operations.",
+    "highlights": [
+      "DN20 self-sealing couplings for emission-free gas handling connections",
+      "Comprehensive assortment of DN20 adapters and fittings",
+      "Service hoses for filling, recovery, and testing applications",
+      "Durable carrying case for transport and storage",
+      "The DN20 V3 Adapter Kit is designed to support SF6 gas filling, recovery, and testing applications across a wide range of gas-insulated equipment. The kit includes DILO self-sealing DN20 couplings, adapters, hoses, and accessories that help create safe, gas-tight connections while minimizing emissions during gas handling operations. Supplied in a durable carrying case, the kit provides the components commonly required for field service and maintenance activities.",
+      "Designed for SF6 gas filling, recovery, and testing",
+      "DN20 self-sealing couplings help minimize gas emissions",
+      "Compatible with a wide range of gas-insulated equipment",
+      "Comprehensive selection of adapters and fittings",
+      "Includes service hoses for field applications",
+      "Durable carrying case for transport and storage",
+      "Supports safe, gas-tight connections",
+      "Ideal for maintenance and service operations"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions (W x H x D)",
+        "value": "24 x 20 x 11 inch (610 × 508 × 279 mm)"
+      },
+      {
+        "label": "Weight",
+        "value": "50 lb (22.7 kg)"
+      }
+    ],
+    "primaryImage": "/products/akdn20v3/product.png",
+    "dimensionImage": "",
+    "galleryImages": [
+      "/products/akdn20v3/product.png",
+      "/products/akdn20v3/view-1.png",
+      "/products/akdn20v3/view-2.png"
+    ],
+    "hasCad": false
+  },
+  {
+    "slug": "3-383-r001-p",
+    "modelNo": "3-383-R001 P",
+    "name": "Ball valve",
+    "title": "Gas Handling Valve",
+    "category": "ball-valves",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "The ball valve has a compact design and is maintenance-free. The notch on the spindle head and the position of the handle show the flow rate (closed or opened). The flow rate is controlled by a ball which is stored in a sealing. Each ball valve is tested for tightness in our works. All ball valves are temperature-resistant from -40 °C to +80 °C. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "20 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-383-r001-p/product.png",
+    "dimensionImage": "/products/3-383-r001-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-383-r001-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-685-r001-t",
+    "modelNo": "3-685-R001 T",
+    "name": "Flange coupling",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN20",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut off automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/3-685-r001-t/product.png",
+    "dimensionImage": "/products/3-685-r001-t/dimensions.png",
+    "galleryImages": [
+      "/products/3-685-r001-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-777-r001-t",
+    "modelNo": "3-777-R001 T",
+    "name": "Flange coupling with 2-hole flange",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN20",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut o automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "20 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/3-777-r001-t/product.png",
+    "dimensionImage": "/products/3-777-r001-t/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-777-r001-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "6-1092-r006",
+    "modelNo": "6-1092-R006",
+    "name": "Transition piece",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut off automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/6-1092-r006/product.png",
+    "dimensionImage": "/products/6-1092-r006/dimensions.png",
+    "galleryImages": [
+      "/products/6-1092-r006/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "sk-282-r020-p",
+    "modelNo": "SK-282-R020 P",
+    "name": "Gauge connecting coupling",
+    "title": "Digital Pressure and Vacuum Gauge",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut o automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "20 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/sk-282-r020-p/product.png",
+    "dimensionImage": "/products/sk-282-r020-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/sk-282-r020-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vk-a-02-20-p",
+    "modelNo": "VK/A-02/20 P",
+    "name": "Coupling groove part",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut off automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/vk-a-02-20-p/product.png",
+    "dimensionImage": "/products/vk-a-02-20-p/dimensions.png",
+    "galleryImages": [
+      "/products/vk-a-02-20-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vk-fl-01-20-t",
+    "modelNo": "VK/FL-01/20 T",
+    "name": "Flange coupling",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN20",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut off automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/vk-fl-01-20-t/product.png",
+    "dimensionImage": "/products/vk-fl-01-20-t/dimensions.png",
+    "galleryImages": [
+      "/products/vk-fl-01-20-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vk-bg-03-20-p",
+    "modelNo": "VK/BG-03/20 P",
+    "name": "Coupling groove part with O-ring",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "G 1 A",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut o automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "20 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "d4",
+        "value": "G 1 A"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/vk-bg-03-20-p/product.png",
+    "dimensionImage": "/products/vk-bg-03-20-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/vk-bg-03-20-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vk-bg-03-20-t",
+    "modelNo": "VK/BG-03/20 T",
+    "name": "Coupling groove part with O-ring",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN20",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "G 1 A",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut o automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "20 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "d4",
+        "value": "G 1 A"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/vk-bg-03-20-t/product.png",
+    "dimensionImage": "/products/vk-bg-03-20-t/dimensions.jpg",
+    "galleryImages": [
+      "/products/vk-bg-03-20-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vk-f-02-20-t",
+    "modelNo": "VK/F-02/20 T",
+    "name": "Coupling tongue part",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN20",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut o automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "20 DN"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/vk-f-02-20-t/product.png",
+    "dimensionImage": "/products/vk-f-02-20-t/dimensions.jpg",
+    "galleryImages": [
+      "/products/vk-f-02-20-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-311-r001-p",
+    "modelNo": "3-311-R001 P",
+    "name": "Intermediate piece",
+    "title": "High-Pressure Adapter",
+    "category": "switchgear-adapters",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "0.87 inch ( 22 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M36x2"
+      },
+      {
+        "label": "L",
+        "value": "1.89 inch ( 48 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "1.02 inch ( 26 mm )"
+      },
+      {
+        "label": "s1",
+        "value": "Wrench size 41"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-311-r001-p/product.png",
+    "dimensionImage": "/products/3-311-r001-p/dimensions.png",
+    "galleryImages": [
+      "/products/3-311-r001-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-920-r002-p",
+    "modelNo": "3-920-R002 P",
+    "name": "Adapter Dilo coupling DN20-Hansen connection",
+    "title": "Gas-Tight Coupling Component",
+    "category": "switchgear-adapters",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-920-r002-p/product.png",
+    "dimensionImage": "/products/3-920-r002-p/dimensions.png",
+    "galleryImages": [
+      "/products/3-920-r002-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "6-1027-r001",
+    "modelNo": "6-1027-R001",
+    "name": "Adapter Dilo coupling DN20-Westinghouse connection",
+    "title": "Gas-Tight Coupling Component",
+    "category": "switchgear-adapters",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva",
+      "Mitsubishi / Toshiba"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/6-1027-r001/product.png",
+    "dimensionImage": "/products/6-1027-r001/dimensions.png",
+    "galleryImages": [
+      "/products/6-1027-r001/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "6-1027-r002",
+    "modelNo": "6-1027-R002",
+    "name": "Adapter Dilo coupling DN20-Westinghouse connection",
+    "title": "Gas-Tight Coupling Component",
+    "category": "switchgear-adapters",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva",
+      "Mitsubishi / Toshiba"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/6-1027-r002/product.png",
+    "dimensionImage": "/products/6-1027-r002/dimensions.png",
+    "galleryImages": [
+      "/products/6-1027-r002/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "6-1027-r003",
+    "modelNo": "6-1027-R003",
+    "name": "Adapter Dilo coupling DN20-Westinghouse connection",
+    "title": "Gas-Tight Coupling Component",
+    "category": "switchgear-adapters",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva",
+      "Mitsubishi / Toshiba"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/6-1027-r003/product.png",
+    "dimensionImage": "/products/6-1027-r003/dimensions.png",
+    "galleryImages": [
+      "/products/6-1027-r003/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "6-1033-r001",
+    "modelNo": "6-1033-R001",
+    "name": "Coupling groove part DN20 to ASEA adapter",
+    "title": "Gas-Tight Coupling Component",
+    "category": "switchgear-adapters",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/6-1033-r001/product.png",
+    "dimensionImage": "/products/6-1033-r001/dimensions.png",
+    "galleryImages": [
+      "/products/6-1033-r001/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "6-1058-r001",
+    "modelNo": "6-1058-R001",
+    "name": "Adapter Dilo Coupling DN20-Magrini connection",
+    "title": "Gas-Tight Coupling Component",
+    "category": "switchgear-adapters",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "d3",
+        "value": "14"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/6-1058-r001/product.png",
+    "dimensionImage": "/products/6-1058-r001/dimensions.png",
+    "galleryImages": [
+      "/products/6-1058-r001/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "6-1058-r002",
+    "modelNo": "6-1058-R002",
+    "name": "Adapter Dilo coupling DN20-Magrini connection",
+    "title": "Gas-Tight Coupling Component",
+    "category": "switchgear-adapters",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "d3",
+        "value": "16"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/6-1058-r002/product.png",
+    "dimensionImage": "/products/6-1058-r002/dimensions.png",
+    "galleryImages": [
+      "/products/6-1058-r002/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "sk-279-r002-p",
+    "modelNo": "SK-279-R002 P",
+    "name": "Adapter Dilo coupling DN20-siemens connection",
+    "title": "Gas-Tight Coupling Component",
+    "category": "switchgear-adapters",
+    "dnSize": "DN20",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "Siemens",
+      "GE / Alstom / Areva"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "d3",
+        "value": "G1"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 41"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/sk-279-r002-p/product.png",
+    "dimensionImage": "/products/sk-279-r002-p/dimensions.png",
+    "galleryImages": [
+      "/products/sk-279-r002-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "akdn4020",
+    "modelNo": "AKDN4020",
+    "name": "Adapter Kit DN40-DN20",
+    "title": "SF6 Gas Handling Accessory",
+    "category": "adapter-kits",
+    "dnSize": "DN20 / DN40",
+    "material": "Industrial Grade",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO Adapter Kits are designed to simplify SF6 gas handling by providing the fittings, couplings, hoses, regulators, and accessories needed to create safe, reliable, and gas-tight connections in the field. Whether performing gas filling, recovery, evacuation, testing, or routine maintenance, these kits help technicians connect to a wide variety of gas-insulated equipment while minimizing emissions and maintaining gas quality. Available in multiple configurations, DILO adapter kits support a range of connection standards and equipment types commonly found in electrical transmission and distribution applications. Many kits feature DILO's self-sealing coupling technology, which helps prevent SF6 emissions during connection and disconnection, supporting environmental compliance and best practices for gas management. Organized in durable carrying cases for easy transport and storage, DILO adapter kits provide a convenient, all-in-one solution for utility personnel, service technicians, and maintenance teams responsible for insulating gas handling operations.",
+    "highlights": [
+      "Complete DN40-DN20 adapter kit",
+      "DN20 adapter fittings",
+      "DN20-to-DN40 step-up adapters",
+      "Protective carrying case",
+      "Foam inserts",
+      "Service accessories as supplied with the standard DN20 kit",
+      "Operating documentation",
+      "The Adapter Kit DN40-DN20 allows technicians to connect DN40 service hoses directly to gas compartments equipped with DN20 connections. The kit contains the same fittings found in the standard DN20 Adapter Kit, along with DN20-to-DN40 step-up adapters that enable higher gas flow rates during recovery, evacuation, and filling operations.",
+      "By utilizing DN40 hoses, operators can reduce gas handling times by at least 20% compared to standard DN20 hose configurations, making the kit particularly valuable for large-volume gas compartments and breaker applications. The kit is supplied in a durable protective carrying case with organized foam inserts for convenient storage and transportation.",
+      "This adapter kit is especially well suited for use with DILO Mega Series service carts and other high-capacity gas handling systems where maximizing flow rates improves overall operational efficiency.",
+      "Connects DN40 service hoses to gas compartments with DN20 fittings",
+      "Includes all fittings from the standard DN20 Adapter Kit",
+      "Additional DN20-to-DN40 step-up adapters included",
+      "Increases gas flow capacity during recovery, evacuation, and filling",
+      "Can reduce recovery times by 20% or more",
+      "Ideal for large-volume breakers and gas compartments",
+      "Optimized for use with DILO Mega Series service carts",
+      "Organized protective carrying case for transport and storage",
+      "Foam-cut inserts protect fittings and accessories",
+      "Supports efficient field service and maintenance operations"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions (W x H x D)",
+        "value": "24 x 20 x 11 inch (610 × 508 × 279 mm)"
+      }
+    ],
+    "primaryImage": "/products/akdn4020/product.png",
+    "dimensionImage": "",
+    "galleryImages": [
+      "/products/akdn4020/product.png"
+    ],
+    "hasCad": false
+  },
+  {
+    "slug": "6-1092-r001",
+    "modelNo": "6-1092-R001",
+    "name": "Transition piece",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN20 / DN40",
+    "material": "Brass / Stainless steel",
+    "pressure": "PN",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut off automatically. All couplings are temperature-resistant from -40 °C to +80 °C. DILO couplings DN40 have a leakrate of 1 x 10^-6 mbar l/s. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN40 one-sided"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20 one-sided"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401 one-sided"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "1.4305 one-sided"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      },
+      {
+        "label": "Material description",
+        "value": "Stainless steel"
+      }
+    ],
+    "primaryImage": "/products/6-1092-r001/product.png",
+    "dimensionImage": "/products/6-1092-r001/dimensions.png",
+    "galleryImages": [
+      "/products/6-1092-r001/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-816-r001-p",
+    "modelNo": "3-816-R001 P",
+    "name": "Transition piece",
+    "title": "High-Pressure Adapter",
+    "category": "switchgear-adapters",
+    "dnSize": "DN20 / DN40",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN40"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN20"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-816-r001-p/product.png",
+    "dimensionImage": "/products/3-816-r001-p/dimensions.png",
+    "galleryImages": [
+      "/products/3-816-r001-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-679-r001-p",
+    "modelNo": "3-679-R001 P",
+    "name": "Ball valve",
+    "title": "Gas Handling Valve",
+    "category": "ball-valves",
+    "dnSize": "DN40",
+    "material": "Brass",
+    "pressure": "PN25",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "The ball valve has a compact design and is maintenance-free. The notch on the spindle head and the position of the handle show the flow rate (closed or opened). The flow rate is controlled by a ball which is stored in a sealing. Each ball valve is tested for tightness in our works. All ball valves are temperature-resistant from -40 °C to +80 °C. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "25 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "40 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-679-r001-p/product.png",
+    "dimensionImage": "/products/3-679-r001-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-679-r001-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-984-r001-p",
+    "modelNo": "3-984-R001 P",
+    "name": "Intermediate piece",
+    "title": "High-Pressure Adapter",
+    "category": "switchgear-adapters",
+    "dnSize": "DN40",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN40"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "1.65 inch ( 42 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M56x2"
+      },
+      {
+        "label": "L",
+        "value": "2.28 inch ( 58 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "1.14 inch ( 29 mm )"
+      },
+      {
+        "label": "s1",
+        "value": "Wrench size 65"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-984-r001-p/product.png",
+    "dimensionImage": "/products/3-984-r001-p/dimensions.png",
+    "galleryImages": [
+      "/products/3-984-r001-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-408-r007-t",
+    "modelNo": "3-408-R007 T",
+    "name": "DILO couplings DN6",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN6",
+    "material": "Aluminium",
+    "pressure": "PN10",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure-and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut off automatically. All couplings are temperature-resistant from -40 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN10"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN6"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/3-408-r007-t/product.png",
+    "dimensionImage": "/products/3-408-r007-t/dimensions.png",
+    "galleryImages": [
+      "/products/3-408-r007-t/product.png",
+      "/products/3-408-r007-t/view-1.png",
+      "/products/3-408-r007-t/view-2.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-408-r020-t",
+    "modelNo": "3-408-R020 T",
+    "name": "DILO couplings DN6",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN6",
+    "material": "Aluminium",
+    "pressure": "PN10",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure-and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut off automatically. All couplings are temperature-resistant from -40 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN10"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN6"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/3-408-r020-t/product.png",
+    "dimensionImage": "/products/3-408-r020-t/dimensions.png",
+    "galleryImages": [
+      "/products/3-408-r020-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-408-r105-t",
+    "modelNo": "3-408-R105 T",
+    "name": "DILO couplings DN6",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN6",
+    "material": "Aluminium",
+    "pressure": "PN10",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure-and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut off automatically. All couplings are temperature-resistant from -40 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN10"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN6"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/3-408-r105-t/product.png",
+    "dimensionImage": "/products/3-408-r105-t/dimensions.png",
+    "galleryImages": [
+      "/products/3-408-r105-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "akdn8tf",
+    "modelNo": "AKDN8TF",
+    "name": "Adapter Kit DN8 Testing and Filling",
+    "title": "SF6 Gas Handling Accessory",
+    "category": "adapter-kits",
+    "dnSize": "DN8",
+    "material": "Industrial Grade",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO Adapter Kits are designed to simplify SF6 gas handling by providing the fittings, couplings, hoses, regulators, and accessories needed to create safe, reliable, and gas-tight connections in the field. Whether performing gas filling, recovery, evacuation, testing, or routine maintenance, these kits help technicians connect to a wide variety of gas-insulated equipment while minimizing emissions and maintaining gas quality. Available in multiple configurations, DILO adapter kits support a range of connection standards and equipment types commonly found in electrical transmission and distribution applications. Many kits feature DILO's self-sealing coupling technology, which helps prevent SF6 emissions during connection and disconnection, supporting environmental compliance and best practices for gas management. Organized in durable carrying cases for easy transport and storage, DILO adapter kits provide a convenient, all-in-one solution for utility personnel, service technicians, and maintenance teams responsible for insulating gas handling operations.",
+    "highlights": [
+      "DN8 self-sealing couplings and specialty adapter fittings",
+      "SF6 regulator with stainless steel diaphragm and pressure gauge",
+      "15 ft DN8 wire-braided service hose",
+      "20 ft Type 21 wire-braided service hose",
+      "CGA590, JIC flare, Schrader valve, Siemens SP, Malmquist, DN20, and Type 21 connections",
+      "DN8 hose union and Schrader valve extension",
+      "Designed for SF6 testing, filling, and maintenance applications",
+      "The DN8 Testing and Filling Adapter Kit provides the components needed to connect DILO equipment to a wide variety of SF6 gas-insulated equipment. Featuring DILO DN8 self-sealing couplings, specialty adapters, a stainless steel diaphragm regulator, service hoses, and connection accessories, the kit supports safe, efficient, and emission-free gas filling and testing operations. The included fittings accommodate numerous connection standards commonly found throughout the utility industry, making the kit an essential field service solution.",
+      "Designed for SF6 gas filling, testing, and maintenance applications",
+      "Compatible with all DILO measuring devices",
+      "DN8 self-sealing couplings help minimize SF6 emissions",
+      "Includes SF6 regulator with stainless steel diaphragm and pressure gauge",
+      "Includes DN8 and Type 21 wire-braided service hoses",
+      "Supports CGA590, JIC flare, Schrader valve, Malmquist, Siemens SP, Type 21, and DN20 connections",
+      "Includes DN20-to-DN8 adapter for expanded equipment compatibility",
+      "Includes hose union fitting for connecting DN8 service hoses",
+      "Includes Schrader valve extension for specialized service applications",
+      "Durable carrying case for organized storage and transport",
+      "Supports safe, gas-tight field connections"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions (W x H x D)",
+        "value": "24 × 20 × 11 inch (609.6 × 508 × 279.4 mm)"
+      },
+      {
+        "label": "Weight",
+        "value": "45 lb (20.4 kg)"
+      }
+    ],
+    "primaryImage": "/products/akdn8tf/product.png",
+    "dimensionImage": "",
+    "galleryImages": [
+      "/products/akdn8tf/product.png",
+      "/products/akdn8tf/view-1.png",
+      "/products/akdn8tf/view-2.png"
+    ],
+    "hasCad": false
+  },
+  {
+    "slug": "he-6-1071-r050-p",
+    "modelNo": "HE-6-1071-R050 P",
+    "name": "Storage tank connection hose DN8 / 5m long, with DILO coupling spring part DN8 (M30x1.5) + cylinder connection W21.8x1/14’",
+    "title": "Industrial Gas Transfer Hose",
+    "category": "accessories",
+    "dnSize": "DN8",
+    "material": "Industrial Grade",
+    "pressure": "PN64",
+    "thread": "M30x1.5",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      }
+    ],
+    "primaryImage": "/products/he-6-1071-r050-p/product.png",
+    "dimensionImage": "/products/he-6-1071-r050-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/he-6-1071-r050-p/product.png",
+      "/products/he-6-1071-r050-p/view-1.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-365-r001-p",
+    "modelNo": "3-365-R001 P",
+    "name": "Ball valve",
+    "title": "Gas Handling Valve",
+    "category": "ball-valves",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "The ball valve has a compact design and is maintenance-free. The notch on the spindle head and the position of the handle show the flow rate (closed or opened). The flow rate is controlled by a ball which is stored in a sealing. Each ball valve is tested for tightness in our works. All ball valves are temperature-resistant from -40 °C to +80 °C. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-365-r001-p/product.png",
+    "dimensionImage": "/products/3-365-r001-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-365-r001-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-365-r008-p",
+    "modelNo": "3-365-R008 P",
+    "name": "Ball valve with handwheel",
+    "title": "Gas Handling Valve",
+    "category": "ball-valves",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "The ball valve has a compact design and is maintenance-free. The notch on the spindle head and the position of the handle show the flow rate (closed or opened). The flow rate is controlled by a ball which is stored in a sealing. Each ball valve is tested for tightness in our works. All ball valves are temperature-resistant from -40 °C to +80 °C. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-365-r008-p/product.png",
+    "dimensionImage": "/products/3-365-r008-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-365-r008-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-778-r001-t",
+    "modelNo": "3-778-R001 T",
+    "name": "Flange coupling with 2-hole flange",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN8",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut off automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN8"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/3-778-r001-t/product.png",
+    "dimensionImage": "/products/3-778-r001-t/dimensions.png",
+    "galleryImages": [
+      "/products/3-778-r001-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "sk-272-r001-t",
+    "modelNo": "SK-272-R001 T",
+    "name": "Flange coupling",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN8",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut o automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/sk-272-r001-t/product.png",
+    "dimensionImage": "/products/sk-272-r001-t/dimensions.jpg",
+    "galleryImages": [
+      "/products/sk-272-r001-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "sk-272-r003-t",
+    "modelNo": "SK-272-R003 T",
+    "name": "Flange coupling",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN8",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut o automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/sk-272-r003-t/product.png",
+    "dimensionImage": "/products/sk-272-r003-t/dimensions.jpg",
+    "galleryImages": [
+      "/products/sk-272-r003-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vk-a-02-8-p",
+    "modelNo": "VK/A-02/8 P",
+    "name": "Coupling groove part",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut off automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN8"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/vk-a-02-8-p/product.png",
+    "dimensionImage": "/products/vk-a-02-8-p/dimensions.png",
+    "galleryImages": [
+      "/products/vk-a-02-8-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vk-a-02-8-t",
+    "modelNo": "VK/A-02/8 T",
+    "name": "Coupling groove part",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN8",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut off automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN8"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/vk-a-02-8-t/product.png",
+    "dimensionImage": "/products/vk-a-02-8-t/dimensions.png",
+    "galleryImages": [
+      "/products/vk-a-02-8-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vk-bg-03-8-t",
+    "modelNo": "VK/BG-03/8 T",
+    "name": "Coupling groove part with o-ring",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN8",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut off automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN8"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/vk-bg-03-8-t/product.png",
+    "dimensionImage": "/products/vk-bg-03-8-t/dimensions.png",
+    "galleryImages": [
+      "/products/vk-bg-03-8-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vk-f-02-8-t",
+    "modelNo": "VK/F-02/8 T",
+    "name": "Coupling tongue part",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN8",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut off automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN8"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/vk-f-02-8-t/product.png",
+    "dimensionImage": "/products/vk-f-02-8-t/dimensions.png",
+    "galleryImages": [
+      "/products/vk-f-02-8-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vk-bg-03-8-h",
+    "modelNo": "VK/BG-03/8 H",
+    "name": "Coupling groove part with O-Ring",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut o automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0550"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/vk-bg-03-8-h/product.png",
+    "dimensionImage": "/products/vk-bg-03-8-h/dimensions.jpg",
+    "galleryImages": [
+      "/products/vk-bg-03-8-h/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vk-f-02-8-p",
+    "modelNo": "VK/F-02/8 P",
+    "name": "Coupling tongue part",
+    "title": "Gas-Tight Coupling Component",
+    "category": "self-sealing-couplings",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "The coupling allows to establish a connection by simply fitting both coupling parts into each other. Before load relieving of the coupling seats the pressure- and vacuum tight coupling is sealed inside with an O-ring during the coupling process. The coupling is forced to be open in coupled position. If both coupling sides are separated again the sealing seats shut o automatically. All couplings are temperature-resistant from -40 °C to +80 °C. In special version these couplings are also available for a temperature range of -60 °C to +80 °C. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/vk-f-02-8-p/product.png",
+    "dimensionImage": "/products/vk-f-02-8-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/vk-f-02-8-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-245-r001-p",
+    "modelNo": "3-245-R001 P",
+    "name": "American SF6 cylinder connection 0.960\"-14NGO-LH-EXT  -  CGA 590",
+    "title": "Gas-Tight Coupling Component",
+    "category": "cylinder-adapters",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "CGA 590",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO offers a wide range of connections suitable for all commercial SF6 bottles. Thus safe and quick connection of hoses of DILO service carts or SF6 gas refilling devices to the SF6 gas bottles is guaranteed. This refers to bottle connections for new gas as well as for reuse gas. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-245-r001-p/product.png",
+    "dimensionImage": "/products/3-245-r001-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-245-r001-p/product.png",
+      "/products/3-245-r001-p/view-1.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-245-r002-p",
+    "modelNo": "3-245-R002 P",
+    "name": "English SF6 cylinder connection G 5/8  - BS No. 3",
+    "title": "Gas-Tight Coupling Component",
+    "category": "cylinder-adapters",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "G 5/8",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO offers a wide range of connections suitable for all commercial SF6 bottles. Thus safe and quick connection of hoses of DILO service carts or SF6 gas refilling devices to the SF6 gas bottles is guaranteed. This refers to bottle connections for new gas as well as for reuse gas. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-245-r002-p/product.png",
+    "dimensionImage": "/products/3-245-r002-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-245-r002-p/product.png",
+      "/products/3-245-r002-p/view-1.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-245-r004-p",
+    "modelNo": "3-245-R004 P",
+    "name": "English SF6 cylinder connection G 5/8  - BS No. 3",
+    "title": "Gas-Tight Coupling Component",
+    "category": "cylinder-adapters",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "G 5/8",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO offers a wide range of connections suitable for all commercial SF6 bottles. Thus safe and quick connection of hoses of DILO service carts or SF6 gas refilling devices to the SF6 gas bottles is guaranteed. This refers to bottle connections for new gas as well as for reuse gas. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-245-r004-p/product.png",
+    "dimensionImage": "/products/3-245-r004-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-245-r004-p/product.png",
+      "/products/3-245-r004-p/view-1.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-316-r001-p",
+    "modelNo": "3-316-R001 P",
+    "name": "Cylinder connection SF6 with thread W 21,8 x 1/14\" - DIN 477 Nr. 6",
+    "title": "Gas-Tight Coupling Component",
+    "category": "cylinder-adapters",
+    "dnSize": "DN8",
+    "material": "Brass / Stainless Steel",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO offers a wide range of connections suitable for all commercial SF6 bottles. Thus safe and quick connection of hoses of DILO service carts or SF6 gas refilling devices to the SF6 gas bottles is guaranteed. This refers to bottle connections for new gas as well as for reuse gas. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "1.4571"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Stainless Steel"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-316-r001-p/product.png",
+    "dimensionImage": "/products/3-316-r001-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-316-r001-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-334-r002-p",
+    "modelNo": "3-334-R002 P",
+    "name": "American SF6 cylinder connection 0.960\"-14NGO-LH-EXT  -  CGA 590",
+    "title": "Gas-Tight Coupling Component",
+    "category": "cylinder-adapters",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "CGA 590",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO offers a wide range of connections suitable for all commercial SF6 bottles. Thus safe and quick connection of hoses of DILO service carts or SF6 gas refilling devices to the SF6 gas bottles is guaranteed. This refers to bottle connections for new gas as well as for reuse gas. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-334-r002-p/product.png",
+    "dimensionImage": "/products/3-334-r002-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-334-r002-p/product.png",
+      "/products/3-334-r002-p/view-1.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-643-r001-p",
+    "modelNo": "3-643-R001 P",
+    "name": "Chinese SF6 cylinder connection G 5/8  - DIN 477 No. 7",
+    "title": "Gas-Tight Coupling Component",
+    "category": "cylinder-adapters",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "G 5/8",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO offers a wide range of connections suitable for all commercial SF6 bottles. Thus safe and quick connection of hoses of DILO service carts or SF6 gas refilling devices to the SF6 gas bottles is guaranteed. This refers to bottle connections for new gas as well as for reuse gas. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-643-r001-p/product.png",
+    "dimensionImage": "/products/3-643-r001-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-643-r001-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-643-r002-p",
+    "modelNo": "3-643-R002 P",
+    "name": "Chinese SF6 cylinder connection with G 5/8 thread - DIN 477 No. 7",
+    "title": "Gas-Tight Coupling Component",
+    "category": "cylinder-adapters",
+    "dnSize": "DN8",
+    "material": "Brass / Stainless steel",
+    "pressure": "PN64",
+    "thread": "G 5/8",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO offers a wide range of connections suitable for all commercial SF6 bottles. Thus safe and quick connection of hoses of DILO service carts or SF6 gas refilling devices to the SF6 gas bottles is guaranteed. This refers to bottle connections for new gas as well as for reuse gas. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "1.4571"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      },
+      {
+        "label": "Material description",
+        "value": "Stainless steel"
+      }
+    ],
+    "primaryImage": "/products/3-643-r002-p/product.png",
+    "dimensionImage": "/products/3-643-r002-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-643-r002-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-851-r002-p",
+    "modelNo": "3-851-R002 P",
+    "name": "Connection for reuse gas bottle 1\"  - DIN 477 No. 8",
+    "title": "Gas-Tight Coupling Component",
+    "category": "cylinder-adapters",
+    "dnSize": "DN8",
+    "material": "Brass / Stainless steel",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO offers a wide range of connections suitable for all commercial SF6 bottles. Thus safe and quick connection of hoses of DILO service carts or SF6 gas refilling devices to the SF6 gas bottles is guaranteed. This refers to bottle connections for new gas as well as for reuse gas. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "1.4571"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      },
+      {
+        "label": "Material description",
+        "value": "Stainless steel"
+      }
+    ],
+    "primaryImage": "/products/3-851-r002-p/product.png",
+    "dimensionImage": "/products/3-851-r002-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-851-r002-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-851-r003-p",
+    "modelNo": "3-851-R003 P",
+    "name": "Connection for reuse gas bottle 1\"  - DIN 477 No. 8",
+    "title": "Gas-Tight Coupling Component",
+    "category": "cylinder-adapters",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO offers a wide range of connections suitable for all commercial SF6 bottles. Thus safe and quick connection of hoses of DILO service carts or SF6 gas refilling devices to the SF6 gas bottles is guaranteed. This refers to bottle connections for new gas as well as for reuse gas. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-851-r003-p/product.png",
+    "dimensionImage": "/products/3-851-r003-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-851-r003-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "6-1037-r050",
+    "modelNo": "6-1037-R050",
+    "name": "Storage connection hose DN8, 5 meter long with coupling tongue part DN20 on both ends + most common global cylinder connections",
+    "title": "Industrial Gas Transfer Hose",
+    "category": "cylinder-adapters",
+    "dnSize": "DN8",
+    "material": "Industrial Grade",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO offers a wide range of connections suitable for all commercial SF6 bottles. Thus safe and quick connection of hoses of DILO service carts or SF6 gas refilling devices to the SF6 gas bottles is guaranteed. This refers to bottle connections for new gas as well as for reuse gas. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      }
+    ],
+    "primaryImage": "/products/6-1037-r050/product.png",
+    "dimensionImage": "/products/6-1037-r050/dimensions.jpg",
+    "galleryImages": [
+      "/products/6-1037-r050/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "6-1041-r050",
+    "modelNo": "6-1041-R050",
+    "name": "Storage connection hose DN8, 5 meter long with coupling tongue part DN8 on both ends + most common global cylinder connections",
+    "title": "Industrial Gas Transfer Hose",
+    "category": "cylinder-adapters",
+    "dnSize": "DN8",
+    "material": "Industrial Grade",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO offers a wide range of connections suitable for all commercial SF6 bottles. Thus safe and quick connection of hoses of DILO service carts or SF6 gas refilling devices to the SF6 gas bottles is guaranteed. This refers to bottle connections for new gas as well as for reuse gas. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      }
+    ],
+    "primaryImage": "/products/6-1041-r050/product.png",
+    "dimensionImage": "/products/6-1041-r050/dimensions.jpg",
+    "galleryImages": [
+      "/products/6-1041-r050/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-351-r001-p",
+    "modelNo": "3-351-R001 P",
+    "name": "Screw-in Stub",
+    "title": "High-Pressure Adapter",
+    "category": "switchgear-adapters",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN8"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-351-r001-p/product.png",
+    "dimensionImage": "/products/3-351-r001-p/dimensions.png",
+    "galleryImages": [
+      "/products/3-351-r001-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-920-r001-p",
+    "modelNo": "3-920-R001 P",
+    "name": "Adapter Dilo coupling DN8-Hansen connection",
+    "title": "Gas-Tight Coupling Component",
+    "category": "switchgear-adapters",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN8"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-920-r001-p/product.png",
+    "dimensionImage": "/products/3-920-r001-p/dimensions.png",
+    "galleryImages": [
+      "/products/3-920-r001-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "6-1033-r003",
+    "modelNo": "6-1033-R003",
+    "name": "Coupling groove part DN8 to ASEA adapter",
+    "title": "Gas-Tight Coupling Component",
+    "category": "switchgear-adapters",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN8"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/6-1033-r003/product.png",
+    "dimensionImage": "/products/6-1033-r003/dimensions.png",
+    "galleryImages": [
+      "/products/6-1033-r003/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "sk-279-r001-p",
+    "modelNo": "SK-279-R001 P",
+    "name": "Adapter Dilo coupling DN20-siemens connection",
+    "title": "Gas-Tight Coupling Component",
+    "category": "switchgear-adapters",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "Siemens",
+      "GE / Alstom / Areva"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN8"
+      },
+      {
+        "label": "d3",
+        "value": "G3/4"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 32"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/sk-279-r001-p/product.png",
+    "dimensionImage": "/products/sk-279-r001-p/dimensions.png",
+    "galleryImages": [
+      "/products/sk-279-r001-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "sk-279-r003-p",
+    "modelNo": "SK-279-R003 P",
+    "name": "Coupling groove part DN20 to Siemens adapter G1 1/4\"",
+    "title": "Gas-Tight Coupling Component",
+    "category": "switchgear-adapters",
+    "dnSize": "DN8",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "G1",
+    "oemBrands": [
+      "DILO Compatible",
+      "Siemens",
+      "GE / Alstom / Areva"
+    ],
+    "description": "Our product range comprises a large variety of transition pieces and adapters to establish connections between components with different nominal lengths. Thus DILO connecting couplings and hoses allow the comfortable adaption to other coupling systems on switchgear. The suitable connecting parts must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "DN8"
+      },
+      {
+        "label": "d3",
+        "value": "G1 1/4"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 50"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/sk-279-r003-p/product.png",
+    "dimensionImage": "/products/sk-279-r003-p/dimensions.png",
+    "galleryImages": [
+      "/products/sk-279-r003-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "3-251-r001-p",
+    "modelNo": "3-251-R001 P",
+    "name": "Transition piece DN20 / DN8",
+    "title": "SF6 Gas Handling Accessory",
+    "category": "switchgear-adapters",
+    "dnSize": "DN8 / DN20",
+    "material": "Industrial Grade",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "ABB / Hitachi Energy",
+      "Siemens"
+    ],
+    "description": "",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "64 PN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "20 DN"
+      },
+      {
+        "label": "Nominal width (in mm)",
+        "value": "8 DN"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      }
+    ],
+    "primaryImage": "/products/3-251-r001-p/product.png",
+    "dimensionImage": "/products/3-251-r001-p/dimensions.jpg",
+    "galleryImages": [
+      "/products/3-251-r001-p/product.png",
+      "/products/3-251-r001-p/view-1.png",
+      "/products/3-251-r001-p/view-2.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ashk",
+    "modelNo": "ASHK",
+    "name": "Adapter and Service Hose Kit",
+    "title": "SF6 Gas Transfer Hose",
+    "category": "adapter-kits",
+    "dnSize": "General",
+    "material": "Industrial Grade",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO Adapter Kits are designed to simplify SF6 gas handling by providing the fittings, couplings, hoses, regulators, and accessories needed to create safe, reliable, and gas-tight connections in the field. Whether performing gas filling, recovery, evacuation, testing, or routine maintenance, these kits help technicians connect to a wide variety of gas-insulated equipment while minimizing emissions and maintaining gas quality. Available in multiple configurations, DILO adapter kits support a range of connection standards and equipment types commonly found in electrical transmission and distribution applications. Many kits feature DILO's self-sealing coupling technology, which helps prevent SF6 emissions during connection and disconnection, supporting environmental compliance and best practices for gas management. Organized in durable carrying cases for easy transport and storage, DILO adapter kits provide a convenient, all-in-one solution for utility personnel, service technicians, and maintenance teams responsible for insulating gas handling operations.",
+    "highlights": [
+      "DN8 and DN20 self-sealing adapters",
+      "Tee fittings and elbow connections",
+      "SF6 cylinder connections with ball valves",
+      "DN8 and DN20 particle filters",
+      "DN8 and DN20 vacuum equalization valves with particle filters",
+      "Adapter for DILO measuring devices",
+      "DN8 and DN20 metal protective caps",
+      "Spare plastic caps and O-rings",
+      "Transport case with wheels and custom foam inserts",
+      "Cylinder safety ratchet straps",
+      "DILO safety glasses",
+      "Self-laminating field service tags",
+      "Service wrench set",
+      "Virtual DILO equipment training session included",
+      "The Adapter and Service Hose Kit is a versatile field service solution designed to support a wide range of SF6 gas handling tasks. Featuring more than 110 components and over 50 different valves, unions, and adapters, the kit allows technicians to create numerous emission-free gas handling connections, inspect for leaks, filter particulates, and verify pressures safely. With both DN8 and DN20 connection types, it serves as an ideal complement to DILO gas handling equipment and adapter kits.",
+      "Includes both DN8 and DN20 self-sealing adapters",
+      "Supports emission-free SF6 gas handling connections",
+      "Enables leak inspection and pressure verification",
+      "Includes DN8 and DN20 particle filters",
+      "Features DN8 and DN20 tee fittings and elbow connections",
+      "Includes SF6 cylinder connections with ball valves",
+      "Includes vacuum equalization valves with particle filters",
+      "Includes adapter for DILO measuring devices",
+      "Includes spare caps and O-rings for field service",
+      "Compact storage solution for DILO gas handling systems",
+      "Ideal complement to DILO L-Series and B-Series equipment",
+      "Organized transport case with custom foam inserts and wheels",
+      "Specifications:",
+      "Connection Types\tDN8 and DN20 Self-Sealing Couplings",
+      "Total Components\tOver 110 Pieces",
+      "Adapter & Fitting Types\t50+",
+      "Storage Case\tWheeled Case with Custom Foam Inserts",
+      "Applications\tFilling, Recovery, Testing, Leak Inspection & Maintenance",
+      "Equipment Compatibility\tDILO L-Series and B-Series Equipment"
+    ],
+    "specs": [
+      {
+        "label": "Dimensions (W x H x D)",
+        "value": "32x24x20 inch(812.8 × 609.6 × 508.0 mm)"
+      },
+      {
+        "label": "Weight",
+        "value": "125 lb (56.9 kg)"
+      }
+    ],
+    "primaryImage": "/products/ashk/product.png",
+    "dimensionImage": "",
+    "galleryImages": [
+      "/products/ashk/product.png"
+    ],
+    "hasCad": false
+  },
+  {
+    "slug": "3-328-r020-p",
+    "modelNo": "3-328-R020 P",
+    "name": "Gauge union",
+    "title": "Digital Pressure and Vacuum Gauge",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/3-328-r020-p/product.png",
+    "dimensionImage": "/products/3-328-r020-p/dimensions.png",
+    "galleryImages": [
+      "/products/3-328-r020-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1a-ad15-p",
+    "modelNo": "ML1A-AD15 P",
+    "name": "Soldering Stub-Soldering Union",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "0.59 inch ( 15 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M26x1,5"
+      },
+      {
+        "label": "L1",
+        "value": "2.05 inch ( 52 mm )"
+      },
+      {
+        "label": "l1",
+        "value": "0.87 inch ( 22 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.53 inch ( 13,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.2 inch ( 5 mm )"
+      },
+      {
+        "label": "h6",
+        "value": "0.39 inch ( 10 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.39 inch ( 10 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "0.79 inch ( 20 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.2 inch ( 5 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "s1",
+        "value": "Wrench size 27"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 32"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/ml1a-ad15-p/product.png",
+    "dimensionImage": "/products/ml1a-ad15-p/dimensions.png",
+    "galleryImages": [
+      "/products/ml1a-ad15-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1a-ad22-p",
+    "modelNo": "ML1A-AD22 P",
+    "name": "Soldering Stub-Soldering Union",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "0.87 inch ( 22 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "0.75 inch ( 19 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M36x2"
+      },
+      {
+        "label": "L1",
+        "value": "2.13 inch ( 54 mm )"
+      },
+      {
+        "label": "l1",
+        "value": "1.22 inch ( 31 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.61 inch ( 15,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.24 inch ( 6 mm )"
+      },
+      {
+        "label": "h6",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "1.02 inch ( 26 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.28 inch ( 7 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.63 inch ( 16 mm )"
+      },
+      {
+        "label": "s1",
+        "value": "Wrench size 41"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 41"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/ml1a-ad22-p/product.png",
+    "dimensionImage": "/products/ml1a-ad22-p/dimensions.png",
+    "galleryImages": [
+      "/products/ml1a-ad22-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1a-ad42-p",
+    "modelNo": "ML1A-AD42 P",
+    "name": "Soldering Stub-Soldering Union",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "1.65 inch ( 42 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "1.38 inch ( 35 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M56x2"
+      },
+      {
+        "label": "L1",
+        "value": "2.56 inch ( 65 mm )"
+      },
+      {
+        "label": "l1",
+        "value": "1.46 inch ( 37 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.77 inch ( 19,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.28 inch ( 7 mm )"
+      },
+      {
+        "label": "h6",
+        "value": "0.79 inch ( 20 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.79 inch ( 20 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "1.14 inch ( 29 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.28 inch ( 7 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.71 inch ( 18 mm )"
+      },
+      {
+        "label": "s1",
+        "value": "Wrench size 60"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 65"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/ml1a-ad42-p/product.png",
+    "dimensionImage": "/products/ml1a-ad42-p/dimensions.png",
+    "galleryImages": [
+      "/products/ml1a-ad42-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1bo-ad10-p",
+    "modelNo": "ML1BO-AD10 P",
+    "name": "Screw-in Stub-soldering union with O-ring",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "M16x1,5",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "0.39 inch ( 10 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "0.31 inch ( 8 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M20x1,5"
+      },
+      {
+        "label": "d4",
+        "value": "M16x1,5"
+      },
+      {
+        "label": "d7",
+        "value": "1.02 inch ( 26 mm )"
+      },
+      {
+        "label": "L2",
+        "value": "1.57 inch ( 40 mm )"
+      },
+      {
+        "label": "l2",
+        "value": "0.98 inch ( 25 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.37 inch ( 9,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.16 inch ( 4 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.31 inch ( 8 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "0.71 inch ( 18 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.16 inch ( 4 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "i2",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.08 inch ( 2 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size27"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 24"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/ml1bo-ad10-p/product.png",
+    "dimensionImage": "/products/ml1bo-ad10-p/dimensions.png",
+    "galleryImages": [
+      "/products/ml1bo-ad10-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1bo-ad10-t",
+    "modelNo": "ML1BO-AD10 T",
+    "name": "Screw-in Stub-soldering union with O-ring",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "M16x1,5",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "0.39 inch ( 10 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "0.31 inch ( 8 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M20x1,5"
+      },
+      {
+        "label": "d4",
+        "value": "M16x1,5"
+      },
+      {
+        "label": "d7",
+        "value": "1.02 inch ( 26 mm )"
+      },
+      {
+        "label": "L2",
+        "value": "1.57 inch ( 40 mm )"
+      },
+      {
+        "label": "l2",
+        "value": "0.98 inch ( 25 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.37 inch ( 9,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.16 inch ( 4 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.31 inch ( 8 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "0.71 inch ( 18 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.16 inch ( 4 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "i2",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.08 inch ( 2 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size27"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 24"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/ml1bo-ad10-t/product.png",
+    "dimensionImage": "/products/ml1bo-ad10-t/dimensions.png",
+    "galleryImages": [
+      "/products/ml1bo-ad10-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1bo-ad10g-p",
+    "modelNo": "ML1BO-AD10G P",
+    "name": "Screw-in Stub-soldering union with O-ring",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "G 3/8 A",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "0.39 inch ( 10 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "0.31 inch ( 8 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M20x1,5"
+      },
+      {
+        "label": "d4",
+        "value": "G 3/8 A"
+      },
+      {
+        "label": "d7",
+        "value": "1.02 inch ( 26 mm )"
+      },
+      {
+        "label": "L2",
+        "value": "1.57 inch ( 40 mm )"
+      },
+      {
+        "label": "l2",
+        "value": "0.98 inch ( 25 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.37 inch ( 9,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.16 inch ( 4 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.31 inch ( 8 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "0.71 inch ( 18 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.16 inch ( 4 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "i2",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.08 inch ( 2 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size27"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 24"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/ml1bo-ad10g-p/product.png",
+    "dimensionImage": "/products/ml1bo-ad10g-p/dimensions.png",
+    "galleryImages": [
+      "/products/ml1bo-ad10g-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1bo-ad10g-t",
+    "modelNo": "ML1BO-AD10G T",
+    "name": "Screw-in Stub-soldering union with O-ring",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "G 3/8 A",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "0.39 inch ( 10 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "0.31 inch ( 8 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M20x1,5"
+      },
+      {
+        "label": "d4",
+        "value": "G 3/8 A"
+      },
+      {
+        "label": "d7",
+        "value": "1.02 inch ( 26 mm )"
+      },
+      {
+        "label": "L2",
+        "value": "1.57 inch ( 40 mm )"
+      },
+      {
+        "label": "l2",
+        "value": "0.98 inch ( 25 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.37 inch ( 9,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.16 inch ( 4 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.31 inch ( 8 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "0.71 inch ( 18 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.16 inch ( 4 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "i2",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.08 inch ( 2 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size27"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 24"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/ml1bo-ad10g-t/product.png",
+    "dimensionImage": "/products/ml1bo-ad10g-t/dimensions.png",
+    "galleryImages": [
+      "/products/ml1bo-ad10g-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1bo-ad15g-p",
+    "modelNo": "ML1BO-AD15G P",
+    "name": "Screw-in Stub-soldering union with O-ring",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "G 1/2 A",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "0.59 inch ( 15 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M26x1,5"
+      },
+      {
+        "label": "d4",
+        "value": "G 1/2 A"
+      },
+      {
+        "label": "d7",
+        "value": "1.26 inch ( 32 mm )"
+      },
+      {
+        "label": "L2",
+        "value": "1.85 inch ( 47 mm )"
+      },
+      {
+        "label": "l2",
+        "value": "1.06 inch ( 27 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.53 inch ( 13,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.2 inch ( 5 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.39 inch ( 10 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "0.79 inch ( 20 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.2 inch ( 5 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "i2",
+        "value": "0.55 inch ( 14 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.12 inch ( 3 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size32"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 32"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/ml1bo-ad15g-p/product.png",
+    "dimensionImage": "/products/ml1bo-ad15g-p/dimensions.png",
+    "galleryImages": [
+      "/products/ml1bo-ad15g-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1bo-ad22-p",
+    "modelNo": "ML1BO-AD22 P",
+    "name": "Screw-in Stub-soldering union with O-ring",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "M33x2",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "0.87 inch ( 22 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "0.75 inch ( 19 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M36x2"
+      },
+      {
+        "label": "d4",
+        "value": "M33x2"
+      },
+      {
+        "label": "d7",
+        "value": "1.93 inch ( 49 mm )"
+      },
+      {
+        "label": "L2",
+        "value": "2.32 inch ( 59 mm )"
+      },
+      {
+        "label": "l2",
+        "value": "1.42 inch ( 36 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.61 inch ( 15,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.24 inch ( 6 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "1.02 inch ( 26 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.28 inch ( 7 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.63 inch ( 16 mm )"
+      },
+      {
+        "label": "i2",
+        "value": "0.71 inch ( 18 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.12 inch ( 3 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size50"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 41"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/ml1bo-ad22-p/product.png",
+    "dimensionImage": "/products/ml1bo-ad22-p/dimensions.png",
+    "galleryImages": [
+      "/products/ml1bo-ad22-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1bo-ad22-t",
+    "modelNo": "ML1BO-AD22 T",
+    "name": "Screw-in Stub-soldering union with O-ring",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "M33x2",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "0.87 inch ( 22 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "0.75 inch ( 19 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M36x2"
+      },
+      {
+        "label": "d4",
+        "value": "M33x2"
+      },
+      {
+        "label": "d7",
+        "value": "1.93 inch ( 49 mm )"
+      },
+      {
+        "label": "L2",
+        "value": "2.32 inch ( 59 mm )"
+      },
+      {
+        "label": "l2",
+        "value": "1.42 inch ( 36 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.61 inch ( 15,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.24 inch ( 6 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "1.02 inch ( 26 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.28 inch ( 7 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.63 inch ( 16 mm )"
+      },
+      {
+        "label": "i2",
+        "value": "0.71 inch ( 18 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.12 inch ( 3 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size50"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 41"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/ml1bo-ad22-t/product.png",
+    "dimensionImage": "/products/ml1bo-ad22-t/dimensions.png",
+    "galleryImages": [
+      "/products/ml1bo-ad22-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1bo-ad22g-p",
+    "modelNo": "ML1BO-AD22G P",
+    "name": "Screw-in Stub-soldering union with O-ring",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "G1A",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "0.87 inch ( 22 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "0.75 inch ( 19 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M36x2"
+      },
+      {
+        "label": "d4",
+        "value": "G1A"
+      },
+      {
+        "label": "d7",
+        "value": "1.93 inch ( 49 mm )"
+      },
+      {
+        "label": "L2",
+        "value": "2.32 inch ( 59 mm )"
+      },
+      {
+        "label": "l2",
+        "value": "1.42 inch ( 36 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.61 inch ( 15,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.24 inch ( 6 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "1.02 inch ( 26 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.28 inch ( 7 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.63 inch ( 16 mm )"
+      },
+      {
+        "label": "i2",
+        "value": "0.71 inch ( 18 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.12 inch ( 3 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size50"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 41"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/ml1bo-ad22g-p/product.png",
+    "dimensionImage": "/products/ml1bo-ad22g-p/dimensions.png",
+    "galleryImages": [
+      "/products/ml1bo-ad22g-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1bo-ad22g-t",
+    "modelNo": "ML1BO-AD22G T",
+    "name": "Screw-in Stub-soldering union with O-ring",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Aluminium",
+    "pressure": "PN64",
+    "thread": "G1A",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "0.87 inch ( 22 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "0.75 inch ( 19 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M36x2"
+      },
+      {
+        "label": "d4",
+        "value": "G1A"
+      },
+      {
+        "label": "d7",
+        "value": "1.93 inch ( 49 mm )"
+      },
+      {
+        "label": "L2",
+        "value": "2.32 inch ( 59 mm )"
+      },
+      {
+        "label": "l2",
+        "value": "1.42 inch ( 36 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.61 inch ( 15,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.24 inch ( 6 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "1.02 inch ( 26 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.28 inch ( 7 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.63 inch ( 16 mm )"
+      },
+      {
+        "label": "i2",
+        "value": "0.71 inch ( 18 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.12 inch ( 3 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size50"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 41"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "3.2315"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminium"
+      }
+    ],
+    "primaryImage": "/products/ml1bo-ad22g-t/product.png",
+    "dimensionImage": "/products/ml1bo-ad22g-t/dimensions.png",
+    "galleryImages": [
+      "/products/ml1bo-ad22g-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1bo-ad42g-p",
+    "modelNo": "ML1BO-AD42G P",
+    "name": "Screw-in Stub-soldering union with O-ring",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "G 1 1/2 A",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "1.65 inch ( 42 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "1.38 inch ( 35 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M56x2"
+      },
+      {
+        "label": "d4",
+        "value": "G 1 1/2 A"
+      },
+      {
+        "label": "d7",
+        "value": "2.56 inch ( 65 mm )"
+      },
+      {
+        "label": "L2",
+        "value": "2.72 inch ( 69 mm )"
+      },
+      {
+        "label": "l2",
+        "value": "1.61 inch ( 41 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.77 inch ( 19,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.28 inch ( 7 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.79 inch ( 20 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "1.14 inch ( 29 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.28 inch ( 7 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.71 inch ( 18 mm )"
+      },
+      {
+        "label": "i2",
+        "value": "0.87 inch ( 22 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.12 inch ( 3 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size65"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 65"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/ml1bo-ad42g-p/product.png",
+    "dimensionImage": "/products/ml1bo-ad42g-p/dimensions.png",
+    "galleryImages": [
+      "/products/ml1bo-ad42g-p/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "ml1m-ad10-59",
+    "modelNo": "ML1M-AD10/59",
+    "name": "Gauge union",
+    "title": "Digital Pressure and Vacuum Gauge",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Brass",
+    "pressure": "PN64",
+    "thread": "G 1/4",
+    "oemBrands": [
+      "DILO Compatible",
+      "GE / Alstom / Areva"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "Tube outside diameter Ø AD",
+        "value": "0.39 inch ( 10 mm )"
+      },
+      {
+        "label": "d2",
+        "value": "0.31 inch ( 8 mm )"
+      },
+      {
+        "label": "d3",
+        "value": "M20x1,5"
+      },
+      {
+        "label": "d4",
+        "value": "G 1/4"
+      },
+      {
+        "label": "d19",
+        "value": "??? inch ( 5,5 mm )"
+      },
+      {
+        "label": "L10",
+        "value": "1.73 inch ( 44 mm )"
+      },
+      {
+        "label": "l10",
+        "value": "1.14 inch ( 29 mm )"
+      },
+      {
+        "label": "h1",
+        "value": "0.37 inch ( 9,5 mm )"
+      },
+      {
+        "label": "h3",
+        "value": "0.16 inch ( 4 mm )"
+      },
+      {
+        "label": "h7",
+        "value": "0.31 inch ( 8 mm )"
+      },
+      {
+        "label": "m1",
+        "value": "0.71 inch ( 18 mm )"
+      },
+      {
+        "label": "m2",
+        "value": "0.16 inch ( 4 mm )"
+      },
+      {
+        "label": "i2",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "i5",
+        "value": "0.51 inch ( 13 mm )"
+      },
+      {
+        "label": "s3",
+        "value": "Wrench size 24"
+      },
+      {
+        "label": "s8",
+        "value": "Wrench size22"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "2.0401"
+      },
+      {
+        "label": "Material description",
+        "value": "Brass"
+      }
+    ],
+    "primaryImage": "/products/ml1m-ad10-59/product.png",
+    "dimensionImage": "/products/ml1m-ad10-59/dimensions.png",
+    "galleryImages": [
+      "/products/ml1m-ad10-59/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vst03-g1-2a-t",
+    "modelNo": "VST03/G1/2A T",
+    "name": "Plug with whitworth pipe thread",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Aluminum",
+    "pressure": "PN64",
+    "thread": "G 1/2 A",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "d4",
+        "value": "G 1/2 A"
+      },
+      {
+        "label": "d7",
+        "value": "1.42 inch ( 36 mm )"
+      },
+      {
+        "label": "n1",
+        "value": "1.26 inch ( 32 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.59 inch ( 15 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.12 inch ( 3 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size36"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "EN AW-6082"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminum"
+      }
+    ],
+    "primaryImage": "/products/vst03-g1-2a-t/product.png",
+    "dimensionImage": "/products/vst03-g1-2a-t/dimensions.png",
+    "galleryImages": [
+      "/products/vst03-g1-2a-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vst03-g1a-t",
+    "modelNo": "VST03/G1A T",
+    "name": "Plug with whitworth pipe thread",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Aluminum",
+    "pressure": "PN64",
+    "thread": "G1A",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "d4",
+        "value": "G1A"
+      },
+      {
+        "label": "d7",
+        "value": "1.93 inch ( 49 mm )"
+      },
+      {
+        "label": "n1",
+        "value": "1.5 inch ( 38 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.71 inch ( 18 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.12 inch ( 3 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size50"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "EN AW-6082"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminum"
+      }
+    ],
+    "primaryImage": "/products/vst03-g1a-t/product.png",
+    "dimensionImage": "/products/vst03-g1a-t/dimensions.png",
+    "galleryImages": [
+      "/products/vst03-g1a-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vst03-g3-8a-t",
+    "modelNo": "VST03/G3/8A T",
+    "name": "Plug with whitworth pipe thread",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Aluminum",
+    "pressure": "PN64",
+    "thread": "G 3/8 A",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "d4",
+        "value": "G 3/8 A"
+      },
+      {
+        "label": "d7",
+        "value": "1.02 inch ( 26 mm )"
+      },
+      {
+        "label": "n1",
+        "value": "0.94 inch ( 24 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.08 inch ( 2 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size27"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "EN AW-6082"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminum"
+      }
+    ],
+    "primaryImage": "/products/vst03-g3-8a-t/product.png",
+    "dimensionImage": "/products/vst03-g3-8a-t/dimensions.png",
+    "galleryImages": [
+      "/products/vst03-g3-8a-t/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vst03-m16x1-5",
+    "modelNo": "VST03/M16X1,5",
+    "name": "Plug with metric fine thread",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Aluminum",
+    "pressure": "PN64",
+    "thread": "M 16x1.5",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "d4",
+        "value": "M 16x1.5"
+      },
+      {
+        "label": "d7",
+        "value": "1.02 inch ( 26 mm )"
+      },
+      {
+        "label": "n1",
+        "value": "0.94 inch ( 24 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.47 inch ( 12 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.08 inch ( 2 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size27"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "EN AW-6082"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminum"
+      }
+    ],
+    "primaryImage": "/products/vst03-m16x1-5/product.png",
+    "dimensionImage": "/products/vst03-m16x1-5/dimensions.png",
+    "galleryImages": [
+      "/products/vst03-m16x1-5/product.png"
+    ],
+    "hasCad": true
+  },
+  {
+    "slug": "vst03-m33x2",
+    "modelNo": "VST03/M33X2",
+    "name": "Plug with metric fine thread",
+    "title": "High-Pressure Soldering Union",
+    "category": "soldering-unions",
+    "dnSize": "General",
+    "material": "Aluminum",
+    "pressure": "PN64",
+    "thread": "M 33x2",
+    "oemBrands": [
+      "DILO Compatible"
+    ],
+    "description": "DILO soldering unions are particularly used in factory fabrication area piping. DILO offers a very wide variety of unions. Soldering unions are available either with soldering connections on both ends where the highest vibration resistance is required or with a soldering connection on one end and a screw in thread on the other. DILO soldering unions withstand pressures up to 64 bar. Different materials are available for all applications. The suitable connecting parts for DILO couplings must be ordered separately.",
+    "highlights": [],
+    "specs": [
+      {
+        "label": "Nominal pressure (in bar)",
+        "value": "PN64"
+      },
+      {
+        "label": "d4",
+        "value": "M 33x2"
+      },
+      {
+        "label": "d7",
+        "value": "1.93 inch ( 49 mm )"
+      },
+      {
+        "label": "n1",
+        "value": "1.5 inch ( 38 mm )"
+      },
+      {
+        "label": "i1",
+        "value": "0.71 inch ( 18 mm )"
+      },
+      {
+        "label": "a2",
+        "value": "0.12 inch ( 3 mm )"
+      },
+      {
+        "label": "s2",
+        "value": "Wrench size50"
+      },
+      {
+        "label": "Material according to DIN EN",
+        "value": "EN AW-6082"
+      },
+      {
+        "label": "Material description",
+        "value": "Aluminum"
+      }
+    ],
+    "primaryImage": "/products/vst03-m33x2/product.png",
+    "dimensionImage": "/products/vst03-m33x2/dimensions.png",
+    "galleryImages": [
+      "/products/vst03-m33x2/product.png"
+    ],
+    "hasCad": true
+  }
+]

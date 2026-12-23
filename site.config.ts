@@ -23,26 +23,26 @@ type SiteConfig = {
 };
 
 export const siteConfig: SiteConfig = {
-  site_name: "SF6 Solution",
-  site_description: "SF6 Gas Solution - Full Lifecycle of SF6 Gas Solution",
-  site_domain: "https://sf6solution.com",
+  site_name: "SF6 Couplings",
+  site_description:
+    "Industrial SF6 Gas Handling & GIS Fittings — DILO-compatible self-sealing couplings (DN6, DN8, DN20, DN40), OEM switchgear adapters, CGA 590 / DIN 477 cylinder connections, ball valves, and adapter kits.",
+  site_domain: "https://sf6couplings.com",
   brand: {
-    legalName: "SF6 Solution",
+    legalName: "SF6Couplings.com",
     logoPath: "/logo.png",
-    logoUrl: "https://sf6solution.com/logo.png",
+    logoUrl: "https://sf6couplings.com/logo.png",
     socialLinks: [],
   },
   contact: {
     phone: "+86 371 68988008",
-    email: "sales@sf6solution.com",
-    address: "300000+ square meters industrial park",
+    email: "sales@sf6couplings.com",
+    address: "Industrial Manufacturing Park",
     hoursLong: "Monday - Friday: 9:00 AM - 6:00 PM",
     hoursShort: "Mon-Fri: 9:00-18:00",
   },
   footer: {
-    copyrightName: "SF6 Solution",
-    copyrightYears: "2025-present",
-    summary:
-      "We are a professional R&D and manufacturing factory focusing on SF6 gas full lifecycle management, supplying high-quality products including SF6 gas leakage detection sensors, real-time monitoring systems, SF6 recovery & purification equipment, and gas refilling devices, while delivering one-stop eco-friendly SF6 recycling and smart substation safety solutions for the global power energy industry.",
+    copyrightName: "SF6Couplings.com",
+    copyrightYears: "2026",
+    summary: "SF6 Gas Handling & GIS Fittings.",
   },
 };

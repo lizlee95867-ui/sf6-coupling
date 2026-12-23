@@ -41,7 +41,7 @@ function formatImageLabel(img: HTMLImageElement): string {
   }
 
   const rect = img.getBoundingClientRect();
-  if (rect.width < 72 || rect.height < 54) {
+  if (rect.width < 36 || rect.height < 36) {
     return "";
   }
 
@@ -111,6 +111,13 @@ export function ImageHoverTitle() {
 
       // Avoid showing background image tooltips while hovering over hero text/forms/nav
       if (isTextOrControlElement(target)) return null;
+
+      // Allow hovering anywhere inside a product image box that has data-image-name
+      const namedBox = target.closest<HTMLElement>("[data-image-name]");
+      if (namedBox) {
+        const innerImg = namedBox.querySelector("img");
+        if (innerImg) return innerImg;
+      }
 
       // Allow gradient/scrim overlay divs covering an image inside a card/photo box
       const elements = document.elementsFromPoint(clientX, clientY);
@@ -182,7 +189,7 @@ export function ImageHoverTitle() {
   return (
     <div
       role="tooltip"
-      className="pointer-events-none fixed z-[120] max-w-sm truncate rounded-lg border border-white/15 bg-[#031b3b]/92 px-3 py-1.5 text-xs font-semibold text-white shadow-xl backdrop-blur-sm"
+      className="pointer-events-none fixed z-[120] max-w-sm truncate rounded border border-white/15 bg-[#004d28]/95 px-2.5 py-1.5 text-[12px] font-semibold text-white shadow-lg backdrop-blur-sm"
       style={{ left: tooltip.x, top: tooltip.y }}
     >
       {tooltip.label}
